@@ -1,0 +1,1226 @@
+batch_id,production_date,plant,line_id,shift,product_type,material_supplier,operator_experience_years,units_produced,cycle_time_sec,temperature_c,pressure_bar,humidity_pct,batch_rejected
+B00621,2026-04-02,Cikarang,CKR-L2,Shift 2,Housing,Supplier C,2.0,559,,199.5,88.6,52.1,0
+B00341,2026-02-20,Surabaya,SBY-L3,Afternoon,Bracket,Supplier A,2.2,1318,,209.7,90.9,73.8,0
+B00039,2026-01-06,Cikarang ,CKR-L1,morning,Bracket,Supplier E,3.5,1083,25.8,210.8,77.5,51.7,1
+B00195,29/01/2026,CKR,CKR-L2,Afternoon,Gear,Supplier A,4.3,787,35.1,229.6,95.9,74.8,0
+B00516,2026-03-16,Cikarang,CKR-L2,Afternoon,Bracket,Supplier B,8.7,1281,18.0,205.8,90.4,48.5,0
+B00814,2026-05-03,Surabaya,SBY-L3,Night,Shaft,Supplier B,2.1,670,38.7,234.6,95.8,73.9,1
+B00756,2026-04-24,Cikarang,CKR-L2,Night,Bracket,Supplier B,10.6,1268,17.5,220.2,72.1,52.3,0
+B01037,06/06/2026,cikarang,CKR-L4,Morning,Housing,Supplier C,4.3,551,51.9,195.4,78.1,73.5,0
+B00376,26/02/2026,surabaya,SBY-L1,Afternoon,Bracket,Supplier E,6.9,1250,17.5,208.0,81.0,77.9,0
+B00997,2026-05-31,Karawang,KRW-L4,Afternoon,Bracket,Supplier B,3.3,1219,17.4,207.0,75.5,77.7,0
+B00152,2026-01-21,Karawang,KRW-L1,Morning,Bracket,Supplier B,3.4,1240,16.4,194.1,96.7,62.0,1
+B00763,2026-04-24,Cikarang,CKR-L1,Morning,Shaft,Supplier A,1.6,644,43.4,235.4,78.9,60.8,0
+B00609,2026-04-01,Karawang,KRW-L2,Morning,Shaft,Supplier B,3.6,610,39.2,237.9,86.0,59.2,0
+B00600,2026-03-30,karawang,KRW-L1,Morning,Shaft,Supplier D,6.7,555,42.5,,86.3,58.8,1
+B00799,30/04/2026,CKR,CKR-L1,Shift 1,Gear,Supplier C,1.7,766,33.9,227.6,86.7,67.8,1
+B01121,19/06/2026,KRW,KRW-L3,Shift 3,Shaft,Supplier C,6.7,748,35.9,237.6,89.0,77.9,0
+B00431,2026-03-05,Karawang,KRW-L2,Night,Gear,Supplier B,3.1,741,36.2,-999.0,78.6,67.8,0
+B01158,2026-06-24,Karawang,KRW-L1,Shift 1,Bracket,Supplier A,5.9,1117,17.4,200.1,82.7,53.8,0
+B00317,2026-02-17,Cikarang,CKR-L2,Afternoon,Housing,Supplier C,1.3,532,58.9,194.1,74.1,84.1,0
+B00268,2026-02-09,CIKARANG,CKR-L4,Afternoon ,Shaft,Supplier A,3.3,660,42.1,242.0,72.2,69.1,0
+B00108,2026-01-13,Surabaya,SBY-L2,Afternoon,Bracket,Supplier B,6.4,1243,14.6,208.3,73.6,69.2,0
+B00619,2026-04-02,Cikarang,CKR-L3,Night,Housing,Supplier B,9.4,566,48.8,188.9,75.3,58.3,0
+B00593,2026-03-29,Karawang,KRW-L3,Morning,Housing,Supplier C,3.2,533,50.8,194.5,94.6,60.3,0
+B00310,2026-02-15,Cikarang,CKR-L2,Night,Housing,Supplier B,4.6,517,55.8,206.0,75.7,80.5,1
+B01181,2026-06-28,Karawang,KRW-L3,Afternoon,Housing,Supplier A,7.2,479,53.6,205.9,97.8,53.0,0
+B00218,2026-02-02,Cikarang,CKR-L3,afternoon,Gear,Supplier B,7.9,838,31.3,229.7,77.0,73.6,0
+B00061,2026-01-08,Surabaya,SBY-L4,night,Bracket,Supplier C,1.4,1137,19.1,209.7,75.1,67.3,0
+B00354,23/02/2026,CIKARANG,CKR-L1,Morning,Bracket,Supplier C,11.9,1239,15.7,207.6,72.6,65.8,0
+B00498,2026-03-15,Karawang,KRW-L4,morning,Bracket,Supplier B,3.6,1270,17.9,213.6,85.3,71.7,0
+B00690,2026-04-12,Surabaya,SBY-L2,morning,Housing,Supplier C,10.5,550,52.1,202.9,87.6,81.6,0
+B00785,27/04/2026,Karawang,KRW-L3,night,Housing,Supplier C,3.4,408,51.3,193.4,78.8,72.1,0
+B01120,19/06/2026,karawang,KRW-L1,Morning,Bracket,Supplier A,0.8,1196,18.2,209.5,94.6,68.0,0
+B00062,2026-01-08,Karawang,KRW-L4,Morning ,Gear,Supplier A,3.3,873,32.9,229.9,88.0,74.5,0
+B00236,2026-02-05,cikarang,CKR-L1,Shift 1,Shaft,Supplier D,4.2,701,43.5,244.6,83.6,66.6,0
+B00898,2026-05-16,Cikarang,CKR-L4,Afternoon,Gear,Supplier A,4.5,848,33.9,232.8,73.0,82.9,0
+B01194,29/06/2026,karawang,KRW-L4,Morning,Bracket,Supplier B,19.4,1110,14.9,211.7,85.4,63.8,0
+B00471,2026-03-11,Surabaya,SBY-L4,Night,Housing,Supplier A,2.7,475,58.5,199.1,90.2,57.2,0
+B01004,2026-06-01,Surabaya,SBY-L2,Afternoon,Bracket,Supplier A,-3.0,1206,18.5,209.5,86.5,74.9,0
+B00721,2026-04-17,karawang,KRW-L3,Shift 3,Gear,Supplier A,9.4,844,26.8,233.7,82.6,63.8,0
+B00379,2026-02-26,Surabaya,SBY-L1,Morning,Bracket,Supplier A,0.7,1086,19.0,204.8,93.0,76.7,0
+B00588,2026-03-28,karawang,KRW-L4,Shift 1,Housing,Supplier B,2.6,435,49.8,194.3,98.6,50.1,0
+B01108,2026-06-17,Karawang,KRW-L2,Shift 1,Shaft,Supplier B,6.7,714,47.9,236.6,85.6,57.3,0
+B00653,07/04/2026,Karawang,KRW-L1,Afternoon,Housing,Supplier A,,503,58.6,9999.0,87.7,80.5,1
+B00078,2026-01-11,Cikarang,CKR-L4,Shift 1,Bracket,Supplier A,8.9,1198,21.1,202.0,75.6,77.0,0
+B00674,10/04/2026,Cikarang,CKR-L4,Shift 1,Housing,Supplier E,3.2,495,54.0,193.7,81.8,70.1,0
+B00473,2026-03-12,Karawang,KRW-L1,afternoon,Housing,Supplier B,5.9,487,53.7,212.1,80.8,72.1,1
+B01172,2026-06-26,SBY,SBY-L1,Morning,Gear,Supplier B,10.2,847,38.7,,78.0,73.3,0
+B00920,2026-05-19,Surabaya,SBY-L4,morning,Housing,Supplier D,,558,61.1,200.3,78.1,55.7,0
+B00054,2026-01-07,SURABAYA,SBY-L1,Morning,Housing,Supplier B,4.6,537,54.9,199.7,85.0,71.6,0
+B00773,2026-04-26,Cikarang,CKR-L4,afternoon,Gear,Supplier E,3.3,798,26.9,221.6,97.3,47.6,0
+B00762,2026-04-24,Karawang,KRW-L4,Night,Bracket,Supplier E,6.5,1057,14.7,212.8,87.7,76.6,0
+B00045,2026-01-06,Karawang,KRW-L4,morning,Gear,Supplier B,3.4,804,29.4,220.2,90.8,74.3,0
+B00192,2026-01-29,Karawang ,KRW-L4,Morning,Bracket,Supplier B,19.4,1158,19.5,207.5,92.1,62.4,0
+B00032,2026-01-05,CIKARANG,CKR-L2,Night,Gear,Supplier D,5.3,816,35.5,223.2,82.3,72.3,0
+B00470,2026-03-11,KRW,KRW-L4,Morning,Shaft,Supplier B,3.0,557,39.9,245.2,78.6,62.0,0
+B01087,2026-06-14,KARAWANG,KRW-L3,Afternoon,Shaft,Supplier D,3.5,616,40.9,239.5,76.8,52.5,0
+B00375,2026-02-26,Karawang,KRW-L4,Night,Shaft,Supplier C,10.7,584,35.8,243.8,84.2,75.2,0
+B00462,10/03/2026,Cikarang,CKR-L3,Shift 2,Gear,Supplier A,2.3,846,29.6,237.7,88.3,57.5,0
+B00835,2026-05-06,Surabaya,SBY-L2,Night,Bracket,Supplier A,,1130,17.0,201.6,97.0,87.0,1
+B00904,16/05/2026,Karawang,KRW-L3,Shift 1,Housing,Supplier B,1.9,518,50.8,,82.5,66.7,0
+B00070,2026-01-09,SURABAYA,SBY-L3,Afternoon,Bracket,Supplier C,3.5,1288,18.4,210.9,84.2,57.6,0
+B00399,2026-03-01,Surabaya ,SBY-L4,Shift 1,Shaft,Supplier B,8.5,665,45.3,237.8,70.2,72.4,0
+B00280,2026-02-11,CKR,CKR-L2,Morning,Gear,Supplier B,3.5,744,40.4,228.9,87.3,80.9,0
+B00642,2026-04-05,Cikarang,CKR-L1,Morning,Shaft,Supplier E,1.6,684,,242.5,86.1,73.1,0
+B00094,2026-01-12,Cikarang,CKR-L4,Night,Shaft,Supplier A,7.9,626,,236.2,85.8,53.4,0
+B00043,2026-01-06,Surabaya,SBY-L3,Shift 1,Bracket,Supplier C,8.1,1265,18.3,201.3,82.8,82.1,1
+B01111,2026-06-17,Surabaya,SBY-L2,Shift 1,Bracket,Supplier A,2.3,1193,14.2,218.0,79.0,64.7,1
+B00641,2026-04-05,KRW,KRW-L2,Night,Bracket,Supplier D,2.2,1217,17.3,215.0,89.4,66.5,0
+B00577,2026-03-26,Cikarang,CKR-L4,Shift 2,Housing,Supplier B,3.8,490,56.3,198.6,81.6,59.0,0
+B01023,03/06/2026,surabaya,SBY-L4,Afternoon,Bracket,Supplier C,1.9,1169,,206.8,85.0,73.5,1
+B00081,11/01/2026,Cikarang,CKR-L1,Night,Housing,Supplier B,9.4,502,56.3,200.5,74.1,57.5,0
+B00403,2026-03-02,Karawang,KRW-L1,night,Housing,Supplier B,6.5,448,56.6,209.3,97.1,85.8,1
+B00443,2026-03-07,Cikarang,CKR-L4,morning,Gear,Supplier B,2.6,737,34.0,240.7,96.9,66.2,0
+B00124,2026-01-16,Cikarang,CKR-L4,Shift 3,Shaft,Supplier D,10.3,677,39.2,244.5,88.7,75.0,0
+B00170,2026-01-24,Surabaya,SBY-L2,Night,Gear,Supplier B,6.2,836,35.6,233.1,79.4,73.2,1
+B00093,2026-01-12,Surabaya,SBY-L3,afternoon,Bracket,Supplier C,5.0,1137,15.9,205.6,86.0,71.2,0
+B00927,2026-05-20,Surabaya,SBY-L1,Afternoon,Bracket,Supplier A,3.1,1203,13.8,213.0,80.2,60.7,0
+B00515,2026-03-16,Karawang,KRW-L3,night,Housing,Supplier B,6.4,457,56.2,200.1,95.6,62.5,0
+B00592,2026-03-29,Karawang,KRW-L1,Shift 1,Housing,Supplier C,2.3,537,51.1,198.2,80.2,62.5,0
+B00295,2026-02-13,Surabaya,SBY-L4,Morning,Bracket,Supplier E,6.1,1243,20.0,214.7,87.2,75.5,0
+B00240,2026-02-05,Karawang,KRW-L1,Night,Gear,Supplier B,2.3,966,,226.4,71.9,56.7,1
+B00312,16/02/2026,Karawang,KRW-L1,Shift 2,Bracket,Supplier A,6.5,1125,19.4,218.6,79.6,69.3,1
+B00564,2026-03-24,Karawang,KRW-L4,Shift 2,Shaft,Supplier D,4.6,710,45.0,238.0,79.7,61.3,0
+B00040,2026-01-06,SURABAYA,SBY-L1,Afternoon,Shaft,Supplier E,6.1,629,40.1,234.2,87.4,73.2,0
+B00637,2026-04-05,Karawang ,KRW-L1,Morning,Bracket,Supplier B,,1154,17.6,207.2,84.1,60.6,1
+B00450,2026-03-08,Cikarang,CKR-L2,Shift 3,Housing,Supplier B,9.3,541,48.5,190.6,88.5,56.8,0
+B00672,10/04/2026,Surabaya,SBY-L1,Morning,Gear,Supplier C,11.8,771,32.8,229.7,85.1,52.9,0
+B00725,2026-04-17,Karawang ,KRW-L2,Afternoon,Gear,Supplier B,26.3,847,33.2,229.9,88.1,62.7,0
+B00297,2026-02-13,Cikarang,CKR-L1,Night,Bracket,Supplier D,5.5,1285,16.7,215.9,79.5,64.6,0
+B00896,2026-05-15,Cikarang,CKR-L2,Night,Bracket,Supplier A,3.5,1124,20.7,209.8,90.8,65.8,0
+B00963,2026-05-25,CIKARANG,CKR-L4,afternoon,Gear,Supplier A,9.0,859,33.6,215.2,77.0,82.3,0
+B00865,2026-05-10,surabaya,SBY-L4,Afternoon,Bracket,Supplier A,6.1,1125,19.6,210.3,84.1,70.7,0
+B01174,2026-06-27,Cikarang,CKR-L4,Morning,Bracket,Supplier C,11.0,1233,17.3,210.1,90.3,53.9,0
+B00428,05/03/2026,Karawang,KRW-L4,Afternoon,Bracket,Supplier C,1.5,1381,17.2,214.2,83.9,63.6,0
+B01162,25/06/2026,cikarang,CKR-L4,Afternoon,Shaft,Supplier B,6.2,610,,226.7,82.7,70.4,1
+B00178,2026-01-25,Cikarang,CKR-L3,Shift 2,Bracket,Supplier A,3.7,1164,18.1,208.8,86.9,48.9,0
+B00513,2026-03-16,Karawang,KRW-L1,afternoon,Gear,Supplier B,6.8,845,,229.0,82.2,71.0,0
+B00334,2026-02-19,Cikarang,CKR-L4,Shift 1,Shaft,Supplier A,3.0,606,40.6,240.1,80.0,79.1,0
+B00943,2026-05-22,Cikarang,CKR-L4,Night,Bracket,Supplier C,6.6,1096,17.6,204.4,83.4,67.5,0
+B00567,2026-03-25,Karawang,KRW-L2,Shift 2,Housing,Supplier E,22.8,489,47.7,197.0,77.6,60.6,0
+B00096,2026-01-12,Karawang,KRW-L3,Morning,Gear,Supplier A,4.1,907,29.3,222.9,82.6,62.2,0
+B00350,2026-02-22,Karawang,KRW-L3,Afternoon,Shaft,Supplier B,1.0,679,45.9,249.1,79.3,66.1,1
+B00514,2026-03-16,Surabaya,SBY-L1,Afternoon,Gear,Supplier A,5.7,702,,232.2,83.5,73.0,0
+B00058,2026-01-08,Surabaya,SBY-L1,Shift 2,Shaft,Supplier D,7.4,694,45.9,229.9,84.0,72.5,0
+B00838,2026-05-06,Karawang,KRW-L1,Morning ,Shaft,Supplier A,7.8,658,38.6,241.3,86.7,61.6,0
+B01148,2026-06-23,Karawang,KRW-L1,Morning,Bracket,Supplier B,3.3,1262,19.3,215.1,95.5,61.7,1
+B00834,05/05/2026,CKR,CKR-L4,Night ,Housing,Supplier B,5.8,520,53.6,199.1,80.0,60.5,1
+B00885,2026-05-14,Karawang,KRW-L3,Night,Bracket,Supplier B,2.1,1189,,204.1,76.9,35.0,0
+B00301,2026-02-14,Surabaya ,SBY-L3,Night,Bracket,Supplier A,5.8,1290,20.1,205.2,83.5,72.9,0
+B00882,2026-05-13,Cikarang,CKR-L2,Morning,Bracket,Supplier D,5.3,1271,25.2,,94.7,63.9,0
+B01085,2026-06-14,Cikarang,CKR-L4,Afternoon,Shaft,Supplier B,10.6,628,34.0,244.5,78.0,65.6,0
+B01017,2026-06-03,Surabaya,SBY-L1,Shift 1,Shaft,Supplier A,3.0,715,38.9,241.2,89.3,71.7,0
+B01072,2026-06-12,Surabaya,SBY-L1,Morning,Bracket,Supplier A,8.2,1195,15.7,206.4,75.9,75.2,0
+B00165,24/01/2026,Karawang,KRW-L2,Morning,Bracket,Supplier A,4.1,1256,17.6,209.8,87.5,63.2,0
+B00573,2026-03-25,karawang,KRW-L2,Afternoon,Bracket,Supplier A,2.0,1213,14.6,216.7,84.8,55.7,0
+B00915,18/05/2026,surabaya,SBY-L4,Shift 3,Shaft,Supplier C,8.2,577,35.2,227.2,100.6,63.1,0
+B00084,2026-01-11,Surabaya,SBY-L1,Afternoon,Bracket,Supplier A,9.6,1331,15.7,211.1,92.2,61.3,0
+B00129,2026-01-16,Surabaya,SBY-L3,Shift 1,Gear,Supplier C,9.1,707,,228.4,95.4,53.9,1
+B00391,2026-02-27,Karawang,KRW-L1,Afternoon,Gear,Supplier C,5.2,851,27.7,232.9,86.8,58.4,0
+B00149,2026-01-21,Karawang,KRW-L1,Morning,Shaft,Supplier B,9.0,565,35.2,243.6,82.2,56.9,0
+B00003,2026-01-01,Surabaya,SBY-L4,Morning,Gear,Supplier C,4.1,854,30.6,226.0,86.8,51.3,0
+B00042,2026-01-06,KRW,KRW-L4,Night ,Bracket,Supplier D,0.6,1326,20.0,209.2,87.4,69.7,0
+B00766,2026-04-25,Karawang,KRW-L3,Morning,Gear,Supplier C,8.9,822,32.2,239.6,85.1,67.6,0
+B00087,12/01/2026,Karawang,KRW-L2,Afternoon,Gear,Supplier A,4.8,849,,230.5,91.5,72.2,0
+B01118,2026-06-19,Surabaya,SBY-L2,night,Shaft,Supplier E,6.8,603,41.5,244.4,91.8,54.1,0
+B00136,2026-01-17,Karawang,KRW-L1,Afternoon,Housing,Supplier B,4.2,551,,211.0,85.6,71.9,1
+B01154,2026-06-24,Surabaya,SBY-L4,Morning,Housing,Supplier B,1.7,471,,201.9,80.9,80.6,0
+B00798,2026-04-30,SBY,SBY-L1,Morning,Gear,Supplier E,3.9,717,36.3,224.0,87.4,76.6,0
+B00105,2026-01-13,Cikarang,CKR-L2,Shift 2,Gear,Supplier A,2.9,871,32.6,236.8,77.8,84.4,0
+B00485,13/03/2026,Cikarang,CKR-L2,Afternoon,Bracket,Supplier B,2.4,1233,15.1,208.8,80.0,69.0,0
+B00993,2026-05-30,Cikarang,CKR-L3,Afternoon,Gear,Supplier B,14.7,728,34.0,233.7,90.8,64.8,0
+B00914,2026-05-18,Cikarang,CKR-L3,Afternoon,Housing,Supplier C,150.0,415,50.4,200.4,76.7,65.5,0
+B01073,2026-06-12,Cikarang,CKR-L1,night,Bracket,Supplier E,1.0,1064,17.7,205.1,82.9,79.4,0
+B00855,2026-05-09,SBY,SBY-L2,Night,Gear,Supplier C,1.7,789,31.2,222.6,91.6,72.6,1
+B00962,2026-05-25,Surabaya,SBY-L3,Morning,Shaft,Supplier A,3.7,645,38.7,245.0,88.7,73.9,0
+B00551,2026-03-21,Karawang,KRW-L3,Morning,Bracket,Supplier A,14.5,1248,16.2,214.4,79.7,68.0,0
+B00215,2026-02-01,Surabaya,SBY-L4,Morning,Bracket,Supplier A,1.5,1345,19.5,209.6,76.8,63.6,0
+B00448,2026-03-08,Cikarang,CKR-L2,Afternoon,Gear,Supplier A,4.5,764,33.5,228.6,83.0,75.0,0
+B00173,2026-01-25,Cikarang,CKR-L1,Morning,Gear,Supplier C,5.1,822,29.6,229.2,84.7,61.5,0
+B00068,2026-01-09,Karawang,KRW-L4,Afternoon,Housing,Supplier A,12.1,470,54.9,200.8,85.2,80.4,0
+B00774,2026-04-26,Surabaya,SBY-L3,Night,Shaft,Supplier A,6.3,678,41.1,231.1,90.3,62.6,0
+B00202,2026-01-30,Cikarang,CKR-L3,Morning,Housing,Supplier C,11.5,517,53.7,201.5,90.1,55.7,0
+B00828,2026-05-04,surabaya,SBY-L3,Afternoon,Housing,Supplier D,10.1,435,59.0,197.7,91.0,74.4,0
+B00353,2026-02-23,Karawang,KRW-L4,Morning ,Bracket,Supplier A,7.3,1214,19.4,214.7,85.9,74.1,1
+B00281,2026-02-11,CKR,CKR-L3,Shift 2,Bracket,Supplier A,4.7,1075,19.4,207.8,83.5,65.5,0
+B00722,2026-04-17,Karawang,KRW-L2,Morning,Shaft,Supplier D,4.2,669,42.7,239.4,83.1,55.1,0
+B00221,2026-02-02,SBY,SBY-L3,Night,Housing,Supplier D,6.2,521,50.8,190.4,103.3,64.2,0
+B00857,2026-05-09,Karawang,KRW-L3,Afternoon,Bracket,Supplier B,4.6,1268,19.4,,84.0,55.1,0
+B00605,2026-03-31,Surabaya,SBY-L1,Afternoon,Shaft,Supplier D,9.4,631,36.3,239.3,77.2,68.6,0
+B01040,2026-06-06,Cikarang,CKR-L2,Shift 1,Bracket,Supplier B,4.1,1327,16.6,204.6,85.7,59.2,0
+B00781,2026-04-27,Surabaya,SBY-L3,Shift 2,Bracket,Supplier A,14.1,1221,14.2,215.4,73.9,57.6,0
+B00456,2026-03-09,Cikarang,CKR-L1,Morning,Shaft,Supplier B,5.9,643,,244.1,88.4,52.9,1
+B00458,2026-03-10,Karawang,KRW-L4,Morning,Bracket,Supplier C,4.8,1134,18.1,205.9,77.0,64.3,0
+B01175,2026-06-27,Karawang,KRW-L2,Morning ,Housing,Supplier A,0.8,512,526.9,204.5,72.9,70.8,0
+B00412,2026-03-03,Karawang,KRW-L4,night,Shaft,Supplier A,0.6,634,42.0,244.3,87.1,63.7,0
+B00362,24/02/2026,CKR,CKR-L3,Afternoon,Gear,Supplier B,5.8,892,33.7,234.9,80.5,78.6,0
+B00907,2026-05-16,KRW,KRW-L3,Afternoon,Bracket,Supplier C,5.6,1170,19.1,210.9,84.3,74.4,0
+B00260,09/02/2026,Surabaya,SBY-L4,afternoon,Gear,Supplier B,15.7,773,30.8,227.2,93.1,70.8,0
+B00261,2026-02-09,SBY,SBY-L2,Afternoon,Bracket,Supplier C,9.6,1266,18.2,213.9,93.8,73.5,1
+B00923,2026-05-19,Cikarang,CKR-L3,Morning,Shaft,Supplier A,3.6,599,36.7,237.0,74.9,66.8,0
+B01126,2026-06-19,Surabaya,SBY-L4,Afternoon,Housing,Supplier C,4.9,502,47.0,204.5,98.5,75.5,0
+B00438,2026-03-06,Surabaya,SBY-L4,Afternoon,Bracket,Supplier A,7.1,1070,20.8,217.4,81.2,67.9,0
+B00668,2026-04-08,karawang,KRW-L3,Morning,Bracket,Supplier B,9.9,1306,16.9,216.1,74.8,62.9,0
+B00531,18/03/2026,Cikarang,CKR-L4,Shift 1,Bracket,Supplier E,2.4,1231,21.3,219.1,85.6,66.0,0
+B00686,2026-04-11,Karawang,KRW-L3,Shift 3,Gear,Supplier A,2.1,732,29.9,235.4,70.4,68.0,1
+B00316,2026-02-17,Surabaya,SBY-L2,Afternoon,Gear,Supplier A,14.5,764,34.8,233.5,81.4,63.2,0
+B00562,2026-03-24,Cikarang,CKR-L2,Morning,Bracket,Supplier C,2.8,1155,20.2,208.5,81.1,69.3,0
+B00318,2026-02-17,Karawang,KRW-L4,Night,Bracket,Supplier C,1.5,1165,19.5,213.4,86.0,58.3,0
+B01112,2026-06-18,Cikarang ,CKR-L1,night,Bracket,Supplier C,15.5,1091,18.7,214.5,83.2,58.0,0
+B00628,03/04/2026,Surabaya,SBY-L3,Shift 2,Shaft,Supplier A,8.0,628,44.9,246.3,97.4,64.7,0
+B00256,2026-02-08,Cikarang,CKR-L3,Afternoon,Gear,Supplier E,10.7,766,28.9,235.3,85.9,56.2,0
+B00569,2026-03-25,Surabaya,SBY-L1,night,Gear,Supplier B,,846,,9999.0,84.6,72.3,0
+B00908,2026-05-16,Karawang,KRW-L4,night,Housing,Supplier A,6.2,496,53.5,200.4,77.9,54.2,0
+B00937,2026-05-22,cikarang,CKR-L4,Shift 3,Bracket,Supplier B,2.3,1071,14.6,213.0,89.7,75.2,1
+B01039,2026-06-06,Karawang,KRW-L1,Afternoon,Gear,Supplier B,8.3,891,29.3,225.5,84.1,65.6,1
+B00332,2026-02-18,Karawang,KRW-L4,Morning,Gear,Supplier C,0.8,828,27.5,236.4,78.3,84.1,0
+B00623,2026-04-02,Surabaya,SBY-L2,Morning,Housing,Supplier A,16.8,508,52.0,,87.0,61.3,0
+B00749,2026-04-23,Karawang,KRW-L4,Shift 3,Gear,Supplier E,9.1,712,31.2,227.1,87.9,44.9,0
+B00083,2026-01-11,Karawang,KRW-L1,Shift 3,Bracket,Supplier C,4.5,1334,20.0,195.8,84.6,67.8,1
+B00585,2026-03-27,Surabaya,SBY-L2,Morning,Bracket,Supplier A,12.4,1292,18.5,204.4,92.5,61.9,0
+B00294,2026-02-13,Cikarang,CKR-L3,Morning,Housing,Supplier C,4.4,449,57.9,197.7,84.7,55.2,0
+B01020,2026-06-03,Surabaya,SBY-L1,Morning,Gear,Supplier A,2.7,843,27.6,227.1,86.7,80.5,0
+B00858,2026-05-09,Cikarang,CKR-L4,Night,Housing,Supplier A,2.4,543,58.0,196.8,93.5,69.5,0
+B00663,2026-04-08,Karawang,KRW-L4,Night,Gear,Supplier B,6.7,723,34.1,232.8,76.4,62.9,0
+B00733,18/04/2026,Cikarang,CKR-L2,morning,Gear,Supplier A,5.8,749,29.0,229.0,97.4,73.8,0
+B00670,2026-04-09,Karawang,KRW-L2,night,Gear,Supplier A,11.4,780,31.8,227.5,70.9,60.6,0
+B00238,2026-02-05,Surabaya,SBY-L4,Morning,Bracket,Supplier B,3.3,1215,16.4,195.9,88.3,69.8,0
+B00983,2026-05-28,Karawang,KRW-L4,Morning,Bracket,Supplier B,3.0,1286,19.4,216.4,93.9,76.6,0
+B01076,2026-06-13,Surabaya,SBY-L1,Afternoon,Gear,Supplier C,10.9,760,28.1,231.9,99.6,68.7,0
+B00410,03/03/2026,Karawang,KRW-L1,Afternoon,Housing,Supplier A,5.0,518,50.7,196.9,89.2,72.5,1
+B00455,2026-03-09,Surabaya,SBY-L2,Morning,Gear,Supplier C,5.8,710,31.5,224.9,83.1,76.1,0
+B00947,2026-05-23,Karawang,KRW-L1,Night,Bracket,Supplier A,14.5,1121,15.4,206.8,91.3,57.0,0
+B00808,2026-05-01,Cikarang,CKR-L2,Afternoon ,Shaft,Supplier E,6.5,618,36.3,241.5,89.7,69.5,0
+B00233,2026-02-04,Surabaya,SBY-L2,Morning,Shaft,Supplier C,5.3,562,45.1,245.1,89.4,61.2,0
+B00290,2026-02-12,karawang,KRW-L3,Morning,Bracket,Supplier A,13.8,1185,18.1,210.2,77.5,70.0,0
+B01084,14/06/2026,Surabaya,SBY-L3,Afternoon,Bracket,Supplier E,11.2,1114,21.0,217.2,86.0,77.2,0
+B01155,2026-06-24,KARAWANG,KRW-L2,Shift 2,Housing,Supplier D,7.0,466,46.9,182.4,90.0,52.2,0
+B00184,27/01/2026,Surabaya,SBY-L4,Afternoon,Shaft,Supplier A,11.5,647,45.6,233.4,100.5,67.1,0
+B00659,2026-04-07,Cikarang,CKR-L1,Shift 1,Housing,Supplier B,11.2,469,55.1,204.4,95.9,73.4,0
+B00972,2026-05-27,Cikarang,CKR-L1,Morning,Gear,Supplier B,8.5,779,28.9,224.6,76.5,65.7,0
+B00047,2026-01-07,Surabaya,SBY-L4,Afternoon,Shaft,Supplier D,6.5,686,35.0,242.1,87.4,77.7,0
+B00026,2026-01-04,Surabaya,SBY-L3,Shift 2,Shaft,Supplier E,9.4,601,47.9,239.8,76.1,72.0,0
+B00270,2026-02-10,Cikarang,CKR-L3,Morning,Bracket,Supplier D,0.6,1204,19.9,207.1,87.2,74.2,0
+B00372,2026-02-25,Cikarang,CKR-L2,morning,Housing,Supplier D,2.7,524,55.0,205.4,85.6,63.7,0
+B00678,2026-04-10,Surabaya ,SBY-L1,Afternoon,Gear,Supplier C,3.0,895,34.1,224.9,87.7,86.8,0
+B00616,2026-04-01,Karawang,KRW-L2,Afternoon,Gear,Supplier E,3.9,923,33.3,222.4,88.6,62.5,0
+B00027,2026-01-04,Surabaya,SBY-L2,Afternoon,Gear,Supplier C,7.5,948,,220.8,82.7,73.7,0
+B00023,04/01/2026,Cikarang ,CKR-L1,Night,Shaft,Supplier E,9.3,716,42.6,234.8,91.9,76.3,0
+B00364,2026-02-25,Cikarang,CKR-L2,Night,Shaft,Supplier A,2.6,646,39.4,237.2,91.7,66.1,0
+B00321,2026-02-17,KRW,KRW-L1,Afternoon,Shaft,Supplier C,1.6,708,37.7,252.6,77.1,57.9,1
+B00775,2026-04-26,Cikarang,CKR-L4,Night,Shaft,Supplier A,1.0,646,46.1,245.5,83.8,53.9,0
+B00720,2026-04-17,Cikarang,CKR-L3,Shift 2,Bracket,Supplier B,2.8,1266,19.2,205.5,73.3,73.4,0
+B00829,2026-05-05,Karawang,KRW-L1,Morning,Gear,Supplier C,9.6,898,26.8,228.7,95.6,63.6,0
+B00122,2026-01-15,Cikarang,CKR-L2,morning,Gear,Supplier A,8.9,870,28.7,229.0,89.6,72.1,0
+B00957,2026-05-24,Karawang,KRW-L1,Shift 2,Gear,Supplier D,2.9,842,30.6,232.5,94.6,78.1,0
+B01070,12/06/2026,Karawang,KRW-L4,Morning,Housing,Supplier D,6.7,472,49.8,195.2,88.1,63.7,0
+B01107,2026-06-17,SBY,SBY-L2,Morning ,Bracket,Supplier E,1.2,1353,20.9,216.0,90.0,76.7,1
+B00864,2026-05-10,surabaya,SBY-L1,Night,Housing,Supplier A,1.3,509,46.4,196.7,93.6,73.5,0
+B00953,2026-05-24,Surabaya,SBY-L4,Night,Housing,Supplier D,1.0,500,54.0,199.3,98.0,65.3,0
+B00608,2026-03-31,Karawang,KRW-L3,Shift 1,Gear,Supplier A,3.5,778,35.7,228.1,91.0,57.0,0
+B00940,2026-05-22,surabaya,SBY-L1,Shift 1,Shaft,Supplier B,12.0,702,47.6,,86.8,81.3,0
+B00190,2026-01-28,Karawang,KRW-L3,Afternoon,Housing,Supplier A,6.8,463,55.1,207.6,79.7,69.8,0
+B00465,2026-03-11,Cikarang,CKR-L1,Afternoon,Bracket,Supplier B,6.0,1121,20.0,217.3,91.8,64.3,0
+B00171,2026-01-24,Cikarang,CKR-L3,Afternoon,Bracket,Supplier B,1.2,1121,18.1,216.1,76.7,70.1,0
+B00155,2026-01-22,Karawang,KRW-L3,Afternoon,Gear,Supplier D,2.4,806,,225.4,83.4,46.0,0
+B01086,2026-06-14,Cikarang,CKR-L4,Morning,Bracket,Supplier D,10.4,1064,18.7,207.5,96.1,53.3,0
+B00177,25/01/2026,Cikarang,CKR-L1,Night,Bracket,Supplier A,4.7,1230,22.0,,82.7,77.9,0
+B00468,2026-03-11,KRW,KRW-L2,Morning,Shaft,Supplier A,13.5,682,36.0,242.5,91.9,69.2,0
+B00369,2026-02-25,Surabaya,SBY-L1,Morning ,Bracket,Supplier B,3.7,1199,18.4,210.5,92.3,81.5,0
+B01089,2026-06-14,KRW,KRW-L2,Shift 3,Housing,Supplier A,1.9,470,52.1,,82.8,71.9,0
+B00613,2026-04-01,Karawang ,KRW-L3,Afternoon,Gear,Supplier C,3.5,916,32.8,216.7,82.5,66.2,1
+B00633,2026-04-04,Surabaya,SBY-L2,Morning,Gear,Supplier C,6.5,870,32.9,237.5,93.7,66.6,0
+B00489,13/03/2026,Karawang,KRW-L2,Afternoon,Bracket,Supplier B,1.1,1207,15.3,222.7,100.9,75.0,1
+B00432,2026-03-05,Surabaya,SBY-L3,morning,Gear,Supplier E,4.0,756,32.1,219.4,83.3,69.5,0
+B00942,2026-05-22,KRW,KRW-L2,Morning,Shaft,Supplier D,3.8,584,40.5,233.5,98.5,83.3,0
+B00606,31/03/2026,Cikarang,CKR-L2,Night,Gear,Supplier A,15.2,846,28.3,234.5,99.8,48.7,0
+B01141,2026-06-21,Karawang,KRW-L4,Morning,Bracket,Supplier A,9.3,1236,18.5,211.5,89.5,66.6,0
+B00299,2026-02-13,SURABAYA,SBY-L2,Night,Gear,Supplier D,11.3,801,31.8,228.6,84.6,74.2,0
+B00793,2026-04-29,Cikarang,CKR-L2,Morning,Housing,Supplier D,5.0,547,51.8,191.1,91.8,48.6,0
+B00366,2026-02-25,cikarang,CKR-L4,Morning,Bracket,Supplier A,5.7,1092,17.3,204.8,86.8,67.7,0
+B00272,2026-02-10,Karawang,KRW-L1,morning,Bracket,Supplier B,8.3,1198,18.2,,84.1,54.8,0
+B00673,2026-04-10,karawang,KRW-L2,Morning,Gear,Supplier C,4.2,843,36.9,225.7,80.7,57.2,0
+B01095,2026-06-15,Karawang,KRW-L3,Night,Bracket,Supplier E,3.3,1302,15.5,209.6,92.1,74.7,0
+B00426,2026-03-04,surabaya,SBY-L3,Afternoon,Gear,Supplier C,4.4,925,32.6,222.7,75.7,76.1,0
+B01128,2026-06-20,Surabaya,SBY-L1,Afternoon,Shaft,Supplier E,4.4,710,43.6,239.0,87.9,61.7,1
+B00345,2026-02-21,cikarang,CKR-L3,Night,Housing,Supplier A,7.3,522,47.8,198.1,93.3,79.4,0
+B00395,2026-02-28,Karawang,KRW-L3,Morning,Gear,Supplier E,6.0,754,38.1,229.4,73.7,67.3,0
+B00945,2026-05-22,Karawang,KRW-L4,Shift 1,Shaft,Supplier A,2.5,677,44.5,246.8,91.1,61.2,0
+B00067,2026-01-09,Cikarang,CKR-L2,Morning,Bracket,Supplier A,0.9,1214,18.9,214.7,92.4,69.2,1
+B00319,2026-02-17,Surabaya,SBY-L1,Shift 1,Housing,Supplier C,13.8,604,48.0,,96.1,63.4,0
+B00182,2026-01-26,Cikarang,CKR-L1,Night ,Bracket,Supplier B,2.3,1230,21.3,195.9,85.4,72.7,1
+B01007,2026-06-01,Surabaya,SBY-L2,Afternoon,Shaft,Supplier B,5.6,664,45.6,238.4,99.0,81.4,0
+B00736,2026-04-19,Cikarang,CKR-L2,Morning,Gear,Supplier B,13.2,833,26.6,235.4,101.3,68.5,0
+B00506,16/03/2026,Surabaya,SBY-L1,Morning,Housing,Supplier C,9.3,420,,211.2,69.1,69.7,0
+B00373,25/02/2026,Surabaya,SBY-L3,Night,Gear,Supplier D,2.3,762,31.8,227.8,78.0,75.0,0
+B00776,2026-04-26,Cikarang,CKR-L3,Night,Housing,Supplier A,11.9,456,53.5,209.9,77.9,51.5,0
+B00950,2026-05-24,Karawang,KRW-L4,Shift 3,Housing,Supplier E,1.4,521,56.7,194.8,81.0,69.4,0
+B00273,2026-02-10,Karawang,KRW-L1,Morning,Bracket,Supplier C,13.3,1270,17.7,203.5,75.6,55.0,0
+B00244,2026-02-06,Karawang,KRW-L2,Morning,Housing,Supplier C,6.1,563,55.3,194.4,79.8,61.2,0
+B00651,2026-04-07,KRW,KRW-L3,Morning,Gear,Supplier D,1.6,828,33.1,223.7,79.5,65.9,0
+B00080,2026-01-11,Cikarang,CKR-L4,Morning,Shaft,Supplier A,7.6,748,44.2,236.4,78.5,73.6,0
+B00821,2026-05-04,Surabaya,SBY-L1,Morning,Gear,Supplier C,5.9,778,30.8,228.2,87.0,78.8,1
+B00810,2026-05-01,Karawang,KRW-L3,Morning,Housing,Supplier A,5.8,442,51.7,196.4,78.8,62.0,0
+B00118,2026-01-15,Cikarang ,CKR-L3,Morning,Gear,Supplier B,6.3,732,30.4,238.0,87.5,63.1,0
+B00602,2026-03-30,Cikarang,CKR-L1,Night,Shaft,Supplier B,3.4,689,38.6,240.7,92.8,72.2,0
+B00538,19/03/2026,Cikarang,CKR-L1,Shift 2,Gear,Supplier C,2.7,772,37.2,229.1,87.1,69.5,0
+B00630,2026-04-04,Karawang,KRW-L2,Night,Shaft,Supplier A,5.5,717,38.8,234.7,88.3,79.8,0
+B00862,10/05/2026,CKR,CKR-L1,Afternoon,Bracket,Supplier C,8.2,1230,15.4,202.1,94.9,77.7,0
+B01130,2026-06-20,Karawang ,KRW-L1,Afternoon,Shaft,Supplier D,12.8,582,39.2,247.7,94.6,66.1,0
+B00057,2026-01-08,Surabaya,SBY-L1,Afternoon,Bracket,Supplier A,1.5,1173,20.3,206.3,95.3,46.9,0
+B00916,18/05/2026,Karawang,KRW-L2,Afternoon,Housing,Supplier E,7.5,485,56.7,195.1,90.7,63.4,0
+B01193,2026-06-29,Karawang,KRW-L2,Morning,Bracket,Supplier C,7.6,1239,16.1,216.9,83.4,57.2,0
+B00427,2026-03-04,Cikarang,CKR-L4,Afternoon,Gear,Supplier E,12.8,862,31.3,228.1,88.9,75.5,0
+B00180,2026-01-26,Cikarang,CKR-L1,Morning,Shaft,Supplier A,3.6,514,38.9,230.5,74.2,71.6,0
+B00037,2026-01-05,SBY,SBY-L2,Afternoon,Bracket,Supplier A,1.6,1264,17.9,199.5,93.6,68.9,0
+B00863,2026-05-10,Surabaya ,SBY-L1,Morning,Bracket,Supplier A,5.6,1332,17.8,216.8,79.1,63.8,1
+B00671,2026-04-09,Karawang,KRW-L2,morning,Housing,Supplier D,1.1,483,55.5,205.6,80.5,71.2,0
+B00867,2026-05-11,Surabaya,SBY-L1,Afternoon,Bracket,Supplier A,11.6,1029,18.4,219.3,80.3,70.7,0
+B01144,2026-06-22,cikarang,CKR-L4,Night,Housing,Supplier C,5.8,604,51.7,,73.2,63.9,0
+B01060,2026-06-09,Surabaya,SBY-L4,Afternoon,Housing,Supplier A,3.5,479,61.4,206.7,86.9,55.0,0
+B00106,2026-01-13,Cikarang,CKR-L3,Afternoon,Bracket,Supplier A,9.0,1399,18.2,209.3,86.9,49.4,0
+B00734,2026-04-18,Karawang,KRW-L1,Afternoon,Bracket,Supplier B,2.8,1285,18.5,,79.7,68.8,0
+B00570,2026-03-25,Cikarang,CKR-L4,Afternoon,Housing,Supplier A,9.1,384,49.4,196.5,75.3,61.1,0
+B00873,2026-05-12,karawang,KRW-L1,Morning,Gear,Supplier A,2.6,787,31.5,231.7,86.7,70.0,0
+B00711,2026-04-14,Karawang,KRW-L1,Night ,Gear,Supplier A,16.8,819,33.7,233.8,83.7,73.5,0
+B00293,2026-02-13,Surabaya,SBY-L1,Morning,Shaft,Supplier B,12.4,715,37.5,233.3,92.8,75.9,0
+B00289,2026-02-12,Karawang,KRW-L3,Shift 3,Shaft,Supplier C,3.1,640,384.1,233.8,87.5,67.5,0
+B00833,05/05/2026,Surabaya,SBY-L3,Morning,Bracket,Supplier C,5.4,1139,14.5,202.6,89.8,56.9,0
+B01139,2026-06-21,Surabaya,SBY-L1,Shift 1,Housing,Supplier C,2.0,488,58.4,208.9,83.1,80.2,0
+B01185,2026-06-28,surabaya,SBY-L3,Night,Gear,Supplier A,1.9,752,31.5,234.0,89.3,77.3,0
+B01054,2026-06-08,Karawang,KRW-L1,Night,Shaft,Supplier B,12.2,731,44.7,223.5,93.4,79.7,1
+B00041,2026-01-06,Cikarang,CKR-L4,Night,Bracket,Supplier D,7.4,1133,21.4,214.2,83.6,84.8,0
+B00558,2026-03-23,Cikarang,CKR-L4,Afternoon,Bracket,Supplier D,2.3,1131,18.3,215.7,81.3,82.2,0
+B00329,2026-02-18,Cikarang,CKR-L1,Night,Housing,Supplier C,6.7,470,55.5,,88.6,56.5,0
+B00370,2026-02-25,KRW,KRW-L1,Morning,Gear,Supplier D,13.4,783,28.9,223.8,90.2,46.1,0
+B00559,2026-03-23,Cikarang,CKR-L2,Afternoon,Bracket,Supplier E,2.7,1258,,204.7,80.9,68.9,1
+B01012,2026-06-02,Cikarang,CKR-L1,Night,Gear,Supplier A,5.1,860,33.3,231.6,75.9,74.6,1
+B00278,11/02/2026,Surabaya,SBY-L4,Morning,Housing,Supplier A,75.0,494,57.8,197.3,99.5,68.5,0
+B00269,2026-02-10,Karawang,KRW-L4,Shift 2,Gear,Supplier B,1.9,841,29.9,229.5,88.2,77.8,0
+B01140,2026-06-21,Surabaya,SBY-L4,Afternoon,Bracket,Supplier D,6.8,1183,15.8,209.2,88.0,78.7,0
+B00693,2026-04-12,Surabaya,SBY-L2,Afternoon,Housing,Supplier A,2.4,450,52.0,198.3,75.3,83.0,0
+B00666,2026-04-08,Surabaya,SBY-L4,afternoon,Bracket,Supplier E,2.5,1249,17.6,211.1,87.8,70.6,0
+B01051,08/06/2026,Cikarang,CKR-L2,Morning ,Housing,Supplier A,4.2,490,64.6,201.8,69.3,47.4,0
+B01025,2026-06-04,Surabaya,SBY-L2,night,Gear,Supplier D,7.1,785,33.3,233.3,83.2,76.5,0
+B00325,2026-02-18,Surabaya,SBY-L2,Afternoon,Housing,Supplier C,7.0,454,52.5,205.4,75.5,75.3,0
+B01180,2026-06-28,Karawang,KRW-L4,Night,Gear,Supplier E,3.9,827,31.3,224.9,85.9,44.7,0
+B00826,2026-05-04,Karawang,KRW-L4,Morning,Gear,Supplier E,9.6,751,37.4,222.2,73.1,66.0,0
+B00723,2026-04-17,Cikarang,CKR-L1,Afternoon,Bracket,Supplier A,5.6,1296,18.9,,90.2,83.6,0
+B01179,2026-06-28,Cikarang ,CKR-L1,afternoon,Gear,Supplier C,2.0,785,41.9,224.5,92.9,54.1,0
+B00327,2026-02-18,SURABAYA,SBY-L1,Morning,Housing,Supplier A,5.3,566,52.2,201.5,88.9,69.3,0
+B00477,2026-03-12,Karawang,KRW-L4,Afternoon,Shaft,Supplier D,7.9,627,37.4,246.8,93.9,63.9,0
+B00777,2026-04-26,Karawang,KRW-L4,Afternoon,Shaft,Supplier C,3.1,673,33.1,242.1,87.0,67.9,0
+B00208,2026-01-31,Karawang,KRW-L3,Morning ,Shaft,Supplier B,15.4,686,44.3,231.9,82.4,66.4,0
+B00603,2026-03-31,Surabaya,SBY-L3,Morning,Bracket,Supplier A,2.8,1252,19.7,212.6,89.1,62.4,0
+B01171,2026-06-26,Surabaya,SBY-L4,Morning,Gear,Supplier B,3.3,865,30.2,228.4,78.2,63.2,0
+B01188,2026-06-29,Surabaya,SBY-L2,morning,Gear,Supplier C,3.4,745,31.5,233.7,85.9,64.8,0
+B00144,2026-01-19,Karawang,KRW-L4,Night,Housing,Supplier C,9.5,577,56.6,195.5,77.5,74.9,0
+B00251,2026-02-07,Cikarang,CKR-L2,Shift 3,Housing,Supplier B,9.2,531,59.8,206.6,85.2,59.8,0
+B00434,2026-03-06,Karawang,KRW-L2,Morning,Housing,Supplier B,3.2,550,51.3,207.7,90.6,69.9,0
+B00303,2026-02-14,surabaya,SBY-L4,Afternoon,Bracket,Supplier E,0.7,991,20.9,216.4,84.9,76.4,1
+B00404,2026-03-02,Surabaya,SBY-L4,night,Shaft,Supplier E,2.5,575,44.6,237.8,81.2,66.0,0
+B00454,2026-03-09,SBY,SBY-L4,Afternoon,Bracket,Supplier B,9.8,1008,15.4,200.0,90.4,75.5,0
+B00545,20/03/2026,Cikarang,CKR-L4,Shift 2,Housing,Supplier C,5.0,487,436.6,194.9,89.2,64.6,0
+B00764,2026-04-24,Cikarang,CKR-L4,Morning,Bracket,Supplier C,8.9,1234,,206.1,97.1,75.5,0
+B00537,2026-03-19,Cikarang,CKR-L4,Afternoon,Housing,Supplier C,13.1,423,,203.9,91.7,68.4,0
+B00164,2026-01-23,Cikarang,CKR-L3,Morning ,Housing,Supplier A,8.5,550,58.7,197.5,84.2,54.3,0
+B00533,18/03/2026,karawang,KRW-L3,Afternoon,Bracket,Supplier D,3.6,1150,16.4,202.3,84.6,58.7,0
+B00264,2026-02-09,Surabaya,SBY-L1,Morning,Gear,Supplier A,14.1,810,32.7,231.9,85.2,62.0,0
+B00082,2026-01-11,Cikarang,CKR-L4,Morning,Housing,Supplier A,10.1,499,59.0,200.0,72.1,60.9,0
+B00517,2026-03-16,Surabaya,SBY-L2,Shift 1,Shaft,Supplier B,4.3,648,39.6,241.2,90.9,76.1,0
+B00836,2026-05-06,Karawang,KRW-L1,afternoon,Gear,Supplier C,8.0,705,33.0,226.7,77.1,79.9,0
+B00817,2026-05-03,Karawang,KRW-L1,Shift 2,Bracket,Supplier B,19.4,1155,14.6,203.1,91.1,53.7,0
+B01129,2026-06-20,KARAWANG,KRW-L1,Afternoon,Gear,Supplier A,4.0,840,32.4,,82.4,72.3,0
+B00110,2026-01-14,Karawang,KRW-L2,Afternoon,Gear,Supplier A,4.8,785,30.1,227.0,89.8,72.9,0
+B00811,2026-05-02,Karawang,KRW-L2,afternoon,Shaft,Supplier B,2.2,652,36.2,239.2,87.3,67.9,0
+B00591,2026-03-29,KARAWANG,KRW-L1,Night,Bracket,Supplier D,10.9,1217,16.9,209.1,85.8,58.3,0
+B00145,2026-01-20,Karawang,KRW-L1,Night,Shaft,Supplier D,3.1,747,34.0,250.5,80.5,72.9,1
+B00698,2026-04-13,CIKARANG,CKR-L1,Shift 2,Gear,Supplier D,1.1,823,31.7,231.5,86.3,66.4,0
+B00352,2026-02-22,Cikarang,CKR-L3,Night,Gear,Supplier B,9.6,711,32.9,235.3,86.8,77.6,0
+B00275,2026-02-10,Karawang,KRW-L4,Afternoon,Bracket,Supplier D,10.3,1292,21.4,214.2,89.3,62.9,0
+B00840,06/05/2026,Cikarang ,CKR-L3,Afternoon,Bracket,Supplier E,0.5,1123,17.7,207.6,87.2,70.9,0
+B00783,2026-04-27,Surabaya,SBY-L4,Night,Gear,Supplier D,4.6,694,27.9,,83.0,63.4,0
+B00837,2026-05-06,KRW,KRW-L2,Night ,Housing,Supplier A,4.8,520,52.2,205.4,88.6,70.2,0
+B00795,2026-04-29,Karawang,KRW-L3,afternoon,Gear,Supplier C,3.0,656,32.0,,88.3,75.4,0
+B00662,2026-04-08,Surabaya,SBY-L2,Night,Bracket,Supplier D,9.4,1185,20.6,215.3,89.2,78.2,0
+B00639,05/04/2026,Karawang ,KRW-L4,Afternoon,Bracket,Supplier B,4.1,1311,17.0,208.2,88.6,59.1,0
+B00357,23/02/2026,Karawang,KRW-L2,Morning,Housing,Supplier B,8.1,440,54.7,212.1,85.6,47.4,0
+B00679,10/04/2026,Karawang,KRW-L1,Morning,Shaft,Supplier B,3.8,629,51.0,243.3,79.8,72.6,0
+B00870,11/05/2026,KRW,KRW-L3,Afternoon ,Bracket,Supplier B,4.6,1192,19.3,206.1,77.6,56.2,0
+B00088,2026-01-12,Cikarang,CKR-L3,Morning,Gear,Supplier E,9.9,859,35.2,232.2,86.5,62.1,0
+B00740,2026-04-21,Surabaya,SBY-L1,Shift 1,Housing,Supplier A,2.7,549,59.1,208.6,78.3,71.3,0
+B00714,2026-04-15,Cikarang,CKR-L4,Morning,Bracket,Supplier B,2.9,1223,16.0,210.3,82.3,85.4,0
+B00307,2026-02-15,Cikarang,CKR-L2,Afternoon,Shaft,Supplier B,3.6,577,33.7,,91.2,65.9,0
+B00578,2026-03-26,Karawang,KRW-L2,Shift 3,Bracket,Supplier B,15.9,1383,16.1,225.2,97.3,70.9,1
+B00188,2026-01-27,Surabaya,SBY-L3,Afternoon,Bracket,Supplier B,19.9,1315,18.6,206.5,95.2,69.9,0
+B00726,2026-04-18,CKR,CKR-L3,Night,Gear,Supplier A,15.7,814,31.0,228.2,93.2,71.1,0
+B01195,2026-06-30,surabaya,SBY-L1,Morning,Gear,Supplier C,1.4,854,36.2,227.6,82.6,81.0,0
+B00288,2026-02-12,Cikarang,CKR-L4,morning,Housing,Supplier B,4.5,544,56.0,,85.1,46.0,0
+B00918,2026-05-18,Karawang,KRW-L4,Afternoon,Bracket,Supplier A,21.4,1086,15.6,203.4,84.5,61.5,0
+B00704,2026-04-14,Cikarang ,CKR-L2,Shift 3,Housing,Supplier B,7.5,459,,197.7,76.6,66.8,0
+B01045,2026-06-07,Cikarang,CKR-L3,morning,Gear,Supplier A,8.8,793,31.9,220.7,74.4,76.6,1
+B00703,2026-04-14,Karawang,KRW-L1,Afternoon,Shaft,Supplier B,4.6,630,42.7,241.1,94.0,60.4,0
+B00911,2026-05-17,Cikarang,CKR-L3,Morning,Gear,Supplier D,9.8,760,35.0,224.5,88.5,52.9,0
+B00594,2026-03-29,Karawang,KRW-L4,Morning,Bracket,Supplier E,8.3,1295,18.2,207.8,83.1,71.9,0
+B00050,2026-01-07,Cikarang,CKR-L4,Morning,Gear,Supplier B,1.7,747,31.9,228.4,88.9,73.0,0
+B00952,2026-05-24,Karawang,KRW-L3,Shift 1,Housing,Supplier E,9.5,582,51.9,,73.8,67.9,0
+B00607,2026-03-31,Surabaya,SBY-L3,Shift 1,Bracket,Supplier A,7.8,1220,17.7,227.1,79.3,77.1,1
+B00248,2026-02-07,Karawang,KRW-L3,Morning,Housing,Supplier A,,562,51.4,196.7,88.9,52.1,0
+B01002,2026-06-01,cikarang,CKR-L3,Shift 2,Bracket,Supplier A,1.1,1112,18.2,210.7,88.8,66.0,0
+B00435,2026-03-06,surabaya,SBY-L3,Morning,Shaft,Supplier C,13.6,626,37.7,228.7,83.6,68.8,0
+B00912,2026-05-17,Surabaya,SBY-L4,Afternoon,Gear,Supplier B,6.9,818,33.0,220.7,92.0,64.9,0
+B01094,2026-06-15,Surabaya,SBY-L3,Night,Bracket,Supplier E,3.8,1130,19.4,199.0,89.5,84.5,1
+B00919,2026-05-19,Surabaya,SBY-L3,Afternoon,Bracket,Supplier A,4.3,1224,16.0,213.5,90.7,68.6,0
+B00878,2026-05-13,KRW,KRW-L2,Afternoon,Bracket,Supplier A,1.0,1274,18.1,207.3,78.8,74.1,0
+B00398,2026-03-01,Karawang,KRW-L3,Shift 1,Gear,Supplier A,9.9,689,31.3,235.2,72.2,74.9,0
+B00791,2026-04-28,SURABAYA,SBY-L4,Afternoon,Shaft,Supplier A,2.1,619,40.2,254.4,78.2,71.6,0
+B00034,2026-01-05,Cikarang,CKR-L1,Morning,Gear,Supplier A,0.5,864,29.7,236.4,92.7,45.1,0
+B00089,2026-01-12,Surabaya,SBY-L3,Morning,Housing,Supplier B,2.1,492,52.6,,82.3,86.4,0
+B00994,2026-05-30,CIKARANG,CKR-L2,Night,Housing,Supplier C,8.9,516,55.0,207.2,89.1,76.2,0
+B01170,2026-06-26,Surabaya,SBY-L4,Morning,Housing,Supplier A,6.1,467,51.3,192.2,78.8,59.1,0
+B00966,2026-05-26,Cikarang,CKR-L4,night,Shaft,Supplier E,2.2,593,39.4,246.5,98.1,58.0,0
+B00540,2026-03-19,Cikarang,CKR-L4,Shift 1,Gear,Supplier E,1.7,873,38.1,223.9,79.7,56.8,0
+B00085,2026-01-12,Karawang,KRW-L1,Afternoon ,Gear,Supplier A,2.1,819,,230.0,95.4,54.8,0
+B00820,03/05/2026,Surabaya,SBY-L2,Morning,Bracket,Supplier A,6.8,1371,16.2,201.5,82.6,67.6,0
+B00347,2026-02-22,Karawang,KRW-L2,Morning ,Bracket,Supplier C,1.0,1080,20.1,204.4,86.4,60.6,0
+B00847,2026-05-07,Cikarang,CKR-L2,Morning,Housing,Supplier D,4.5,533,61.6,194.3,91.2,57.6,0
+B00132,2026-01-17,KRW,KRW-L4,afternoon,Housing,Supplier B,21.4,492,57.0,,85.8,51.6,0
+B00758,24/04/2026,Karawang,KRW-L4,night,Housing,Supplier A,2.3,521,54.7,202.4,77.8,59.3,0
+B01183,2026-06-28,karawang,KRW-L2,Afternoon,Bracket,Supplier C,4.5,1223,15.7,216.0,83.6,56.9,0
+B00646,2026-04-06,Cikarang,CKR-L2,Night,Housing,Supplier B,4.0,568,,205.2,76.4,57.2,1
+B00866,11/05/2026,Karawang,KRW-L1,Morning,Gear,Supplier E,3.7,838,30.9,231.4,90.1,73.0,0
+B01138,2026-06-21,Cikarang,CKR-L4,Night,Shaft,Supplier A,5.7,563,32.1,243.2,86.6,62.6,0
+B00377,2026-02-26,CKR,CKR-L4,Night,Housing,Supplier A,0.4,402,50.2,201.9,72.8,69.3,0
+B00612,2026-04-01,Cikarang,CKR-L3,Night,Housing,Supplier D,0.9,556,54.4,197.3,87.4,67.7,0
+B00484,2026-03-13,SURABAYA,SBY-L3,Night,Bracket,Supplier B,3.8,1286,17.2,209.1,74.6,69.9,0
+B00342,2026-02-20,Surabaya,SBY-L2,Morning,Gear,Supplier C,2.0,838,28.3,230.7,86.7,67.5,0
+B00457,09/03/2026,CKR,CKR-L3,afternoon,Bracket,Supplier D,2.0,1156,19.5,202.4,77.1,56.6,0
+B01137,2026-06-20,Cikarang,CKR-L3,Morning,Shaft,Supplier E,1.0,628,40.2,,84.5,61.6,0
+B00801,2026-04-30,Cikarang,CKR-L3,Morning,Housing,Supplier A,18.9,490,53.9,200.5,91.1,69.0,0
+B00079,2026-01-11,KRW,KRW-L2,Morning,Housing,Supplier B,7.1,464,61.1,211.8,86.1,67.8,1
+B01200,30/06/2026,Cikarang,CKR-L3,afternoon,Gear,Supplier A,3.0,709,32.4,232.3,79.6,81.6,0
+B01166,26/06/2026,surabaya,SBY-L1,Night,Shaft,Supplier A,5.5,682,36.5,245.1,75.7,53.7,0
+B00063,08/01/2026,Cikarang,CKR-L4,Night,Bracket,Supplier A,5.3,1292,18.9,212.5,72.2,59.6,0
+B01050,2026-06-08,surabaya,SBY-L4,Night ,Gear,Supplier C,8.5,861,27.2,227.0,92.2,62.6,0
+B00709,2026-04-14,SBY,SBY-L1,Afternoon,Shaft,Supplier D,5.8,655,35.7,232.9,91.7,72.9,0
+B00842,2026-05-06,Cikarang,CKR-L1,Afternoon,Gear,Supplier E,8.2,760,28.4,,68.1,67.6,0
+B00220,02/02/2026,Cikarang,CKR-L4,afternoon,Bracket,Supplier B,6.0,1285,15.9,207.9,77.4,72.5,0
+B00483,2026-03-13,Cikarang,CKR-L1,Morning,Bracket,Supplier C,10.2,1366,,217.4,73.6,63.6,0
+B00153,2026-01-21,cikarang,CKR-L3,Afternoon,Bracket,Supplier D,5.9,1162,19.1,215.7,81.5,82.8,0
+B00326,2026-02-18,Karawang ,KRW-L3,Morning,Housing,Supplier A,3.6,539,58.3,198.4,82.6,81.1,0
+B00308,15/02/2026,Karawang,KRW-L2,Afternoon,Bracket,Supplier A,8.5,1114,17.8,,74.8,63.6,0
+B00905,16/05/2026,cikarang,CKR-L3,Afternoon,Housing,Supplier B,4.8,535,48.8,194.4,86.5,72.4,0
+B00710,14/04/2026,cikarang,CKR-L3,Night,Housing,Supplier D,3.9,518,48.6,193.4,73.1,67.5,0
+B00615,2026-04-01,Cikarang,CKR-L3,Morning,Shaft,Supplier D,2.7,664,33.2,244.4,88.7,55.8,0
+B00636,2026-04-05,Surabaya,SBY-L2,Morning,Bracket,Supplier A,5.0,1249,18.4,199.5,89.4,70.5,0
+B00204,2026-01-30,Surabaya,SBY-L4,Morning ,Gear,Supplier C,16.4,727,177.7,237.0,95.7,51.3,0
+B00816,2026-05-03,Karawang,KRW-L1,Morning,Gear,Supplier D,4.2,960,31.7,237.1,92.7,52.2,0
+B01117,2026-06-19,Karawang,KRW-L2,Morning,Shaft,Supplier C,11.8,662,40.4,232.2,87.3,62.8,1
+B00005,2026-01-01,surabaya,SBY-L1,afternoon,Gear,Supplier C,8.2,753,30.5,238.7,104.1,73.0,0
+B00503,2026-03-15,SURABAYA,SBY-L1,Night,Gear,Supplier D,1.4,810,34.7,228.0,99.7,89.7,1
+B00743,2026-04-22,CKR,CKR-L3,Night,Gear,Supplier D,2.9,787,38.2,233.5,81.3,69.2,0
+B00383,2026-02-26,Surabaya,SBY-L3,Morning,Bracket,Supplier B,0.8,1090,15.0,206.9,82.7,76.8,0
+B00130,2026-01-16,karawang,KRW-L3,Afternoon,Bracket,Supplier B,2.0,1162,19.8,216.4,94.2,77.8,0
+B00772,26/04/2026,surabaya,SBY-L1,Night,Gear,Supplier D,7.0,842,39.3,233.2,83.5,80.3,0
+B00797,2026-04-29,Cikarang,CKR-L2,Afternoon,Gear,Supplier C,10.5,790,37.2,239.6,83.1,73.3,0
+B01033,2026-06-05,karawang,KRW-L1,Shift 2,Gear,Supplier C,3.3,648,28.6,226.8,81.3,60.0,0
+B00501,2026-03-15,Karawang,KRW-L4,Morning,Housing,Supplier D,2.7,506,47.5,201.5,72.5,78.3,0
+B00626,2026-04-03,Surabaya,SBY-L4,Morning,Bracket,Supplier A,2.5,1302,19.2,206.8,94.5,71.8,0
+B00072,2026-01-10,Surabaya,SBY-L4,Afternoon,Gear,Supplier B,2.8,750,,225.2,91.5,77.4,0
+B00627,2026-04-03,Cikarang,CKR-L4,Shift 1,Bracket,Supplier B,11.1,1327,18.7,202.5,77.2,65.7,0
+B00401,2026-03-01,Cikarang,CKR-L1,Afternoon,Shaft,Supplier E,7.2,677,36.7,232.4,87.2,73.7,0
+B00708,14/04/2026,Surabaya,SBY-L2,Night,Shaft,Supplier D,3.5,666,46.0,252.6,81.3,66.7,0
+B00691,2026-04-12,Cikarang,CKR-L4,Afternoon,Housing,Supplier A,14.6,445,54.8,210.2,82.2,71.0,0
+B01189,2026-06-29,Karawang ,KRW-L3,Night,Bracket,Supplier A,3.4,1222,18.3,,87.9,68.8,0
+B00262,2026-02-09,Surabaya,SBY-L2,Shift 1,Bracket,Supplier D,14.6,1356,17.7,210.9,73.1,88.4,0
+B00747,2026-04-23,Karawang,KRW-L4,Afternoon,Bracket,Supplier C,,1051,18.3,213.9,73.5,66.4,0
+B00560,23/03/2026,Surabaya,SBY-L1,Morning,Shaft,Supplier A,4.9,630,39.7,242.4,75.3,72.2,0
+B00203,30/01/2026,SBY,SBY-L3,Night,Bracket,Supplier A,5.4,1372,19.5,211.3,86.7,82.5,0
+B01176,2026-06-27,SURABAYA,SBY-L4,Morning,Shaft,Supplier C,12.7,686,36.8,245.4,93.4,60.8,0
+B00071,2026-01-09,Karawang,KRW-L1,Afternoon,Bracket,Supplier B,3.2,1288,19.1,209.5,93.5,64.3,0
+B01152,2026-06-24,Karawang,KRW-L2,Night,Housing,Supplier B,1.2,520,49.6,176.6,87.1,54.6,1
+B01003,2026-06-01,Karawang,KRW-L4,Night,Bracket,Supplier B,,1129,17.9,210.0,96.7,59.1,0
+B00128,2026-01-16,Surabaya,SBY-L2,Night,Bracket,Supplier A,4.3,1424,18.2,210.5,91.9,64.8,0
+B00371,2026-02-25,Karawang,KRW-L4,morning,Gear,Supplier C,2.8,877,33.3,237.7,97.7,63.5,0
+B00135,2026-01-17,KARAWANG,KRW-L1,Night,Shaft,Supplier B,3.1,627,38.1,237.8,83.8,82.9,0
+B00524,2026-03-17,KARAWANG,KRW-L2,Shift 1,Shaft,Supplier C,6.0,650,42.4,251.3,69.8,60.0,0
+B00697,2026-04-13,Karawang,KRW-L2,Shift 2,Gear,Supplier A,2.2,689,37.0,224.0,75.6,64.4,0
+B00222,02/02/2026,Cikarang,CKR-L3,Night,Bracket,Supplier B,2.6,1216,18.0,195.1,91.3,54.6,0
+B01196,2026-06-30,cikarang,CKR-L4,Night,Gear,Supplier E,0.6,820,33.9,238.8,88.9,38.0,0
+B00129,2026-01-16,Surabaya,SBY-L3,Shift 1,Gear,Supplier C,9.1,707,,228.4,95.4,53.9,1
+B01199,2026-06-30,Surabaya,SBY-L4,Shift 2,Housing,Supplier A,8.3,453,,194.5,74.4,69.9,0
+B01113,18/06/2026,Cikarang,CKR-L2,morning,Shaft,Supplier C,0.9,623,37.1,233.5,74.0,69.6,1
+B00737,2026-04-19,Surabaya,SBY-L4,Afternoon,Housing,Supplier A,5.8,507,60.3,206.6,83.2,73.2,0
+B00692,2026-04-12,Surabaya,SBY-L1,Afternoon,Shaft,Supplier D,7.1,689,38.8,242.5,95.8,71.5,0
+B00406,2026-03-02,Cikarang,CKR-L1,morning,Shaft,Supplier B,6.1,606,39.4,-999.0,75.9,68.0,0
+B01092,2026-06-15,Surabaya,SBY-L1,Shift 3,Bracket,Supplier A,2.2,1216,20.5,206.3,83.4,82.8,0
+B00939,2026-05-22,Karawang,KRW-L1,Night,Bracket,Supplier B,10.4,1319,20.8,206.8,77.6,61.0,0
+B00832,2026-05-05,Karawang ,KRW-L1,Shift 3,Shaft,Supplier B,3.4,644,42.0,223.1,79.5,66.1,1
+B01145,2026-06-22,karawang,KRW-L1,Afternoon,Bracket,Supplier C,4.5,1024,15.6,214.8,76.8,55.0,0
+B00211,2026-01-31,Surabaya,SBY-L1,Night,Bracket,Supplier B,13.3,1072,24.7,211.3,96.3,71.6,0
+B00388,2026-02-27,Cikarang,CKR-L1,Shift 3,Bracket,Supplier A,1.4,1324,15.8,208.0,86.6,57.2,0
+B00917,2026-05-18,Cikarang,CKR-L3,Night,Gear,Supplier B,8.5,742,33.2,231.7,84.0,73.4,0
+B00752,2026-04-23,Karawang,KRW-L3,Morning,Gear,Supplier A,5.6,824,34.1,245.4,83.1,75.5,1
+B00894,2026-05-15,surabaya,SBY-L4,Afternoon,Bracket,Supplier B,5.3,1334,19.2,207.9,76.0,71.2,0
+B00263,2026-02-09,Cikarang ,CKR-L3,afternoon,Housing,Supplier C,4.5,491,,200.6,82.0,85.6,0
+B00305,2026-02-14,Karawang,KRW-L4,Morning,Bracket,Supplier A,4.6,1254,16.8,202.6,82.5,73.8,0
+B00283,2026-02-11,Surabaya ,SBY-L1,Night,Shaft,Supplier E,4.0,670,38.8,222.7,85.8,79.3,1
+B01129,2026-06-20,KARAWANG,KRW-L1,Afternoon,Gear,Supplier A,4.0,840,32.4,,82.4,72.3,0
+B00822,2026-05-04,Cikarang ,CKR-L3,Afternoon,Housing,Supplier B,6.4,475,59.9,,83.4,62.1,0
+B00509,2026-03-16,CIKARANG,CKR-L2,Morning,Shaft,Supplier B,16.5,716,,241.7,91.0,86.5,0
+B00340,19/02/2026,SURABAYA,SBY-L3,morning,Housing,Supplier D,19.1,487,50.9,197.7,96.9,47.6,0
+B00337,2026-02-19,Karawang,KRW-L4,Morning,Housing,Supplier A,0.6,509,,207.5,84.8,73.1,1
+B00860,2026-05-09,Cikarang,CKR-L4,Shift 1,Bracket,Supplier B,13.1,1204,21.0,,86.2,68.3,0
+B00796,2026-04-29,Cikarang,CKR-L3,Night,Bracket,Supplier D,8.5,1282,16.7,210.7,83.9,84.3,0
+B00156,2026-01-22,Cikarang,CKR-L3,morning,Gear,Supplier A,3.2,886,29.1,231.3,74.9,56.7,0
+B00536,2026-03-19,Cikarang,CKR-L1,Night,Gear,Supplier A,7.0,764,36.6,234.5,80.3,71.1,0
+B00852,2026-05-08,Surabaya,SBY-L3,Afternoon,Gear,Supplier E,1.9,755,28.9,230.9,89.3,72.3,1
+B01016,2026-06-02,Cikarang,CKR-L1,Night,Gear,Supplier D,15.5,819,25.1,225.8,79.7,60.4,0
+B00831,2026-05-05,CIKARANG,CKR-L3,Shift 2,Bracket,Supplier B,4.2,1276,19.9,207.6,71.2,52.3,0
+B00074,2026-01-10,karawang,KRW-L1,afternoon,Gear,Supplier A,5.5,663,35.5,229.0,80.9,61.8,0
+B00044,2026-01-06,Surabaya ,SBY-L2,Night,Bracket,Supplier C,3.7,1194,18.9,,81.7,65.2,0
+B00475,2026-03-12,SURABAYA,SBY-L2,Shift 1,Bracket,Supplier A,9.5,1225,,213.0,77.0,78.6,0
+B00549,2026-03-21,Karawang,KRW-L2,Morning,Bracket,Supplier E,2.1,1287,17.4,203.1,87.0,78.7,1
+B00845,07/05/2026,Cikarang,CKR-L3,Morning,Gear,Supplier C,2.9,808,28.6,220.1,81.0,56.7,0
+B00755,24/04/2026,karawang,KRW-L3,Morning,Shaft,Supplier C,8.3,565,40.2,247.8,82.3,60.6,0
+B00986,2026-05-28,Karawang,KRW-L1,Afternoon,Gear,Supplier C,,708,28.7,227.3,95.8,60.8,0
+B00504,2026-03-15,SBY,SBY-L2,Shift 1,Housing,Supplier E,1.9,580,56.9,206.0,78.3,55.0,0
+B00254,2026-02-08,Cikarang,CKR-L3,Afternoon,Bracket,Supplier C,5.9,1279,16.5,208.3,101.3,75.9,0
+B01110,2026-06-17,CKR,CKR-L4,Morning,Shaft,Supplier C,6.7,614,41.7,240.4,74.8,67.0,0
+B00097,2026-01-12,Karawang ,KRW-L4,Afternoon,Gear,Supplier E,2.6,690,26.4,236.9,85.1,58.7,0
+B00279,2026-02-11,Surabaya,SBY-L4,Afternoon,Shaft,Supplier A,4.6,543,36.8,241.4,91.1,58.1,0
+B00669,2026-04-09,Karawang,KRW-L4,Shift 2,Shaft,Supplier A,5.5,677,40.4,233.2,91.8,71.1,0
+B00899,2026-05-16,karawang,KRW-L4,morning,Housing,Supplier D,10.4,458,56.1,196.5,91.0,67.8,0
+B00789,2026-04-28,SURABAYA,SBY-L2,Morning,Bracket,Supplier A,7.4,1261,17.5,198.7,83.7,68.7,0
+B00296,13/02/2026,Cikarang ,CKR-L3,afternoon,Gear,Supplier A,14.4,835,35.6,236.6,79.2,77.3,1
+B00680,2026-04-11,Surabaya,SBY-L3,Night,Shaft,Supplier E,1.9,682,34.9,237.1,90.4,70.3,0
+B00346,2026-02-21,Cikarang,CKR-L3,Morning,Bracket,Supplier D,6.4,1202,18.6,214.3,79.2,78.7,0
+B01005,2026-06-01,Surabaya,SBY-L1,Night,Bracket,Supplier D,3.1,1303,17.7,217.1,89.8,79.4,1
+B00099,2026-01-13,Karawang,KRW-L1,Afternoon,Housing,Supplier D,3.3,522,55.9,195.1,72.9,58.9,0
+B00897,2026-05-15,Karawang,KRW-L4,Afternoon,Gear,Supplier E,4.7,775,30.1,218.8,90.9,78.4,0
+B00971,2026-05-27,Surabaya,SBY-L3,Night,Bracket,Supplier A,2.1,1043,17.5,203.7,80.7,57.9,1
+B00973,2026-05-27,surabaya,SBY-L3,Afternoon,Bracket,Supplier B,88.0,1359,16.4,202.8,91.0,73.9,0
+B00768,2026-04-25,Cikarang,CKR-L3,Morning,Bracket,Supplier B,2.5,1185,19.2,208.2,102.6,76.7,0
+B00075,2026-01-10,Karawang,KRW-L2,Afternoon,Shaft,Supplier B,5.5,637,33.4,244.2,75.1,69.7,0
+B00266,2026-02-09,Cikarang,CKR-L2,Night,Housing,Supplier C,4.0,505,69.8,205.8,84.5,57.2,0
+B00539,2026-03-19,Cikarang,CKR-L2,Afternoon,Gear,Supplier A,1.7,800,28.4,230.4,80.8,52.1,0
+B00131,2026-01-16,Cikarang,CKR-L3,Afternoon,Gear,Supplier D,9.9,814,36.3,238.7,84.4,68.4,0
+B00563,2026-03-24,Surabaya,SBY-L1,night,Housing,Supplier A,2.7,415,50.4,204.1,81.1,70.8,0
+B00064,2026-01-08,Cikarang,CKR-L3,Afternoon ,Shaft,Supplier D,15.6,687,42.4,252.7,87.5,81.0,0
+B00012,2026-01-02,karawang,KRW-L4,Night,Housing,Supplier C,3.9,464,58.5,206.5,91.8,58.6,0
+B01046,2026-06-07,Karawang,KRW-L2,Morning,Shaft,Supplier E,2.5,653,40.0,232.5,86.9,57.1,0
+B00356,2026-02-23,Karawang,KRW-L3,night,Housing,Supplier B,11.0,572,56.0,204.4,80.7,56.6,0
+B00028,2026-01-04,Cikarang,CKR-L3,Shift 2,Bracket,Supplier A,10.5,1199,14.5,210.0,77.2,71.2,0
+B00753,2026-04-23,Surabaya,SBY-L2,Morning,Housing,Supplier A,7.2,559,54.1,211.1,76.7,84.4,0
+B00425,2026-03-04,Surabaya ,SBY-L3,Afternoon,Bracket,Supplier C,11.3,1255,19.4,219.0,79.8,76.5,0
+B00025,2026-01-04,karawang,KRW-L2,Night,Housing,Supplier D,4.4,437,57.5,203.8,78.1,72.5,0
+B00331,2026-02-18,Karawang,KRW-L3,Morning,Gear,Supplier A,4.6,835,31.0,235.5,82.0,79.6,0
+B00657,07/04/2026,Cikarang,CKR-L2,Afternoon,Bracket,Supplier D,3.7,1182,19.1,212.2,81.1,51.9,0
+B01019,03/06/2026,Surabaya,SBY-L4,Afternoon,Shaft,Supplier E,-2.0,604,35.5,251.4,93.3,69.6,0
+B00552,2026-03-21,Surabaya,SBY-L1,Morning,Bracket,Supplier A,8.4,1237,19.1,208.8,95.3,71.9,0
+B00715,2026-04-15,Surabaya,SBY-L4,Shift 2,Bracket,Supplier C,6.2,1247,21.5,210.4,80.5,68.2,0
+B01029,2026-06-04,SBY,SBY-L1,Morning,Bracket,Supplier A,5.3,1321,21.2,216.7,83.7,84.1,0
+B00924,2026-05-20,Surabaya,SBY-L4,Morning,Bracket,Supplier E,7.0,1147,17.5,218.7,76.5,66.5,0
+B00169,2026-01-24,Cikarang,CKR-L2,Shift 2,Bracket,Supplier B,8.2,1067,19.4,210.7,80.3,82.5,0
+B00287,2026-02-12,SBY,SBY-L1,Morning,Housing,Supplier B,5.0,542,55.4,198.8,84.3,53.8,0
+B01101,17/06/2026,CIKARANG,CKR-L1,Morning,Housing,Supplier D,8.7,480,53.0,,87.8,57.1,1
+B00561,2026-03-23,Cikarang,CKR-L2,Shift 3,Gear,Supplier B,6.9,878,30.8,232.0,81.4,66.1,0
+B00015,2026-01-03,Cikarang,CKR-L3,Night,Shaft,Supplier B,5.8,621,40.0,240.9,83.2,61.5,0
+B00420,2026-03-04,CKR,CKR-L3,Shift 2,Bracket,Supplier B,9.4,1318,20.0,212.7,83.8,42.6,0
+B00189,27/01/2026,KARAWANG,KRW-L3,Shift 2,Shaft,Supplier B,13.8,730,39.2,233.8,74.6,62.9,0
+B00437,2026-03-06,Cikarang,CKR-L2,Shift 1,Bracket,Supplier D,3.3,1303,18.3,,77.2,74.5,0
+B01047,2026-06-07,Karawang,KRW-L3,Morning,Bracket,Supplier C,12.9,1069,147.7,207.1,86.7,64.6,0
+B01198,2026-06-30,cikarang,CKR-L2,Afternoon ,Shaft,Supplier B,3.9,659,35.9,234.1,85.0,76.1,0
+B00417,2026-03-04,Karawang,KRW-L2,Afternoon,Bracket,Supplier A,2.9,1262,22.0,211.2,83.7,46.8,0
+B00984,2026-05-28,KRW,KRW-L3,Shift 1,Gear,Supplier C,10.6,730,37.4,230.6,82.8,56.5,0
+B00408,2026-03-02,Cikarang,CKR-L3,Morning,Housing,Supplier C,1.5,488,55.3,200.6,85.0,83.5,0
+B00397,28/02/2026,Karawang,KRW-L4,Afternoon,Bracket,Supplier A,4.2,1186,17.4,216.5,79.7,58.8,0
+B00765,2026-04-25,KARAWANG,KRW-L4,Afternoon,Gear,Supplier E,6.0,717,37.0,,84.9,65.5,1
+B01012,2026-06-02,Cikarang,CKR-L1,Night,Gear,Supplier A,5.1,860,33.3,231.6,75.9,74.6,1
+B00792,2026-04-28,Cikarang,CKR-L3,morning,Shaft,Supplier B,11.4,598,39.6,,71.9,58.4,0
+B00910,2026-05-17,Cikarang,CKR-L1,Morning,Housing,Supplier A,4.6,570,56.3,202.1,80.9,73.5,0
+B00193,2026-01-29,CIKARANG,CKR-L3,morning,Gear,Supplier B,9.6,774,27.8,238.1,80.0,53.6,0
+B00150,21/01/2026,Surabaya,SBY-L2,Morning,Bracket,Supplier A,1.4,1229,15.7,210.1,85.3,60.6,0
+B00727,2026-04-18,Cikarang,CKR-L1,Night,Shaft,Supplier B,1.2,636,35.7,236.5,81.6,75.2,0
+B00648,2026-04-06,Cikarang ,CKR-L4,Morning,Shaft,Supplier D,9.0,727,39.6,239.2,84.8,73.8,0
+B00802,2026-04-30,Surabaya,SBY-L3,Shift 3,Shaft,Supplier C,5.5,671,43.8,242.0,79.9,72.1,0
+B00300,2026-02-14,Cikarang,CKR-L1,Afternoon,Housing,Supplier A,11.0,534,59.1,196.3,79.3,70.4,0
+B01008,2026-06-01,CIKARANG,CKR-L2,Morning,Bracket,Supplier A,9.3,1350,17.6,198.0,85.0,54.5,0
+B00900,2026-05-16,Cikarang,CKR-L3,Night ,Housing,Supplier E,3.8,596,,206.9,96.9,80.7,0
+B00241,2026-02-06,Surabaya,SBY-L2,night,Gear,Supplier D,2.1,788,33.6,232.0,90.4,68.4,0
+B00200,2026-01-30,cikarang,CKR-L1,Afternoon,Gear,Supplier B,1.4,806,32.1,230.8,84.1,64.5,0
+B00046,2026-01-06,CKR,CKR-L4,Afternoon,Bracket,Supplier D,2.3,1243,17.5,,79.5,61.4,0
+B00883,2026-05-14,Surabaya,SBY-L4,Night,Bracket,Supplier A,1.2,1214,16.1,212.6,82.3,69.9,0
+B00541,2026-03-19,Surabaya,SBY-L2,Morning,Bracket,Supplier C,2.7,1020,18.9,207.4,84.9,71.7,0
+B00617,2026-04-01,Surabaya,SBY-L2,Afternoon,Housing,Supplier E,2.0,427,51.1,201.2,80.3,82.5,0
+B00138,2026-01-17,Surabaya,SBY-L1,Morning,Gear,Supplier E,5.7,831,31.7,-999.0,92.8,86.3,0
+B00958,2026-05-24,CKR,CKR-L2,Afternoon ,Gear,Supplier A,1.8,694,294.0,230.1,83.6,64.9,0
+B01122,2026-06-19,Cikarang,CKR-L2,Morning,Bracket,Supplier D,2.8,1096,21.3,209.7,84.6,63.0,0
+B00534,2026-03-18,Cikarang,CKR-L4,Morning,Bracket,Supplier B,10.2,1180,,206.6,93.1,59.7,0
+B00696,2026-04-12,Surabaya,SBY-L3,Shift 1,Gear,Supplier C,2.6,726,36.2,236.1,76.3,62.3,0
+B00825,2026-05-04,Cikarang,CKR-L3,morning,Gear,Supplier D,4.7,837,36.6,225.4,93.4,69.9,0
+B00701,2026-04-13,Cikarang,CKR-L3,Afternoon,Bracket,Supplier A,5.5,1181,19.7,211.0,81.1,62.6,0
+B01013,2026-06-02,Karawang,KRW-L3,Morning,Bracket,Supplier C,6.2,1109,16.0,200.9,100.5,60.8,0
+B00382,2026-02-26,Karawang,KRW-L2,Morning,Housing,Supplier A,5.2,482,52.9,204.0,82.6,68.5,0
+B00769,25/04/2026,Karawang,KRW-L3,Afternoon,Housing,Supplier D,3.1,492,56.7,200.3,88.4,65.5,0
+B00152,2026-01-21,Karawang,KRW-L1,Morning,Bracket,Supplier B,3.4,1240,16.4,194.1,96.7,62.0,1
+B00449,08/03/2026,Karawang,KRW-L2,Afternoon,Bracket,Supplier D,9.4,1062,17.0,210.0,70.4,76.3,0
+B00511,2026-03-16,Cikarang,CKR-L1,Morning,Housing,Supplier B,9.4,475,52.7,208.9,75.5,67.9,1
+B00424,2026-03-04,Surabaya,SBY-L1,Afternoon,Bracket,Supplier C,7.3,1090,18.6,212.1,75.5,65.5,0
+B00007,02/01/2026,Karawang,KRW-L2,Afternoon,Bracket,Supplier B,3.2,1264,17.5,204.1,92.8,65.7,0
+B00098,2026-01-13,Karawang,KRW-L2,Afternoon,Housing,Supplier B,8.7,570,54.3,191.4,92.8,70.0,0
+B00411,2026-03-03,Surabaya,SBY-L4,Morning,Gear,Supplier C,4.6,760,31.0,230.1,80.9,76.6,0
+B00159,2026-01-22,Karawang,KRW-L1,Morning,Bracket,Supplier C,3.8,1076,138.9,220.6,94.0,63.1,1
+B00565,2026-03-24,Surabaya,SBY-L1,Afternoon,Shaft,Supplier E,7.6,636,31.7,243.9,96.1,76.8,0
+B00989,2026-05-29,Karawang,KRW-L4,Morning,Bracket,Supplier C,3.9,1069,15.9,209.7,88.2,79.2,0
+B00655,2026-04-07,Karawang,KRW-L3,Morning,Bracket,Supplier C,3.9,1131,19.5,,91.2,61.6,0
+B00033,2026-01-05,Karawang,KRW-L1,Morning,Shaft,Supplier B,1.5,610,48.5,245.1,77.6,73.1,1
+B00665,08/04/2026,Karawang,KRW-L2,Shift 2,Bracket,Supplier A,4.9,1111,16.6,211.3,74.5,49.7,0
+B00954,24/05/2026,karawang,KRW-L3,Night,Gear,Supplier A,2.2,819,34.4,218.9,88.5,76.9,0
+B00522,2026-03-17,Karawang,KRW-L3,Morning,Shaft,Supplier B,4.3,651,40.9,245.8,77.1,78.0,0
+B00335,2026-02-19,Karawang,KRW-L3,Morning,Bracket,Supplier C,9.3,1129,15.2,205.7,85.3,63.0,0
+B00491,2026-03-14,Surabaya ,SBY-L4,Shift 3,Housing,Supplier D,9.5,458,48.9,200.4,70.4,78.3,0
+B00656,2026-04-07,CIKARANG,CKR-L1,Shift 2,Gear,Supplier B,,886,31.9,230.7,82.3,67.0,0
+B00259,09/02/2026,Karawang,KRW-L3,Afternoon,Gear,Supplier A,2.3,755,,230.2,83.1,59.6,0
+B00172,2026-01-25,Cikarang,CKR-L3,Night,Bracket,Supplier C,20.7,1094,17.3,219.2,87.0,69.4,0
+B01131,2026-06-20,SURABAYA,SBY-L4,Shift 1,Shaft,Supplier C,0.3,650,43.6,244.4,88.3,78.0,0
+B00548,2026-03-21,Cikarang,CKR-L2,Afternoon,Gear,Supplier A,2.3,856,30.0,223.0,92.3,65.9,0
+B00237,2026-02-05,Surabaya ,SBY-L1,Morning,Gear,Supplier A,7.6,772,33.1,231.8,89.9,56.6,0
+B00385,2026-02-26,karawang,KRW-L1,Shift 1,Bracket,Supplier A,10.9,1328,17.1,193.6,100.0,64.8,1
+B00938,2026-05-22,Karawang,KRW-L3,Afternoon,Bracket,Supplier C,3.6,1394,19.0,216.5,81.0,78.7,0
+B00024,2026-01-04,Karawang,KRW-L1,Night,Bracket,Supplier D,6.5,1173,17.2,204.3,88.2,77.9,1
+B00853,2026-05-08,SBY,SBY-L1,Morning,Gear,Supplier B,17.8,769,32.0,229.7,86.0,85.2,0
+B01042,2026-06-06,Karawang,KRW-L2,Morning,Bracket,Supplier A,3.8,1129,21.7,,75.6,50.4,0
+B01143,2026-06-22,Cikarang ,CKR-L2,Afternoon,Bracket,Supplier B,5.6,1345,16.2,222.2,99.0,64.7,0
+B00546,2026-03-21,Cikarang,CKR-L4,Afternoon,Bracket,Supplier B,3.2,1379,22.1,213.3,85.5,74.2,0
+B00675,2026-04-10,Cikarang,CKR-L3,Night,Housing,Supplier C,3.4,560,47.0,194.3,88.7,62.7,0
+B00478,2026-03-12,Karawang,KRW-L1,Shift 1,Bracket,Supplier A,6.5,1315,,219.2,80.8,59.5,0
+B01053,08/06/2026,Cikarang,CKR-L3,Shift 1,Bracket,Supplier A,16.9,1152,20.9,214.0,90.1,73.2,0
+B01091,2026-06-14,Surabaya,SBY-L2,Afternoon,Bracket,Supplier C,1.7,1188,18.6,198.8,75.3,74.6,1
+B00760,2026-04-24,Karawang,KRW-L2,Morning,Shaft,Supplier A,0.4,599,36.7,240.6,73.8,87.4,0
+B00154,2026-01-22,CIKARANG,CKR-L3,Morning,Shaft,Supplier A,7.8,568,41.5,234.0,78.9,90.5,0
+B00123,2026-01-15,Cikarang,CKR-L2,Morning,Housing,Supplier A,7.6,503,50.6,204.4,88.1,44.6,0
+B00784,2026-04-27,Cikarang,CKR-L1,Shift 2,Housing,Supplier C,4.3,454,60.6,,75.3,64.5,0
+B01023,03/06/2026,surabaya,SBY-L4,Afternoon,Bracket,Supplier C,1.9,1169,,206.8,85.0,73.5,1
+B00121,2026-01-15,Surabaya,SBY-L1,Morning,Housing,Supplier E,5.8,530,72.1,193.4,93.4,67.7,1
+B00951,2026-05-24,Cikarang,CKR-L2,Afternoon ,Gear,Supplier B,6.9,878,35.2,223.2,86.0,67.3,1
+B00583,2026-03-27,Surabaya,SBY-L3,Shift 1,Housing,Supplier A,6.5,487,53.4,194.8,80.0,67.8,0
+B00601,30/03/2026,SBY,SBY-L4,Shift 2,Housing,Supplier E,5.6,491,49.2,209.1,78.8,73.6,0
+B00464,10/03/2026,Surabaya,SBY-L4,Shift 1,Bracket,Supplier B,10.1,1422,16.2,204.9,83.6,74.4,0
+B00889,2026-05-15,Karawang,KRW-L1,Morning,Shaft,Supplier D,4.4,634,41.2,248.6,89.0,66.8,0
+B00661,2026-04-08,Cikarang,CKR-L3,Morning,Housing,Supplier A,1.0,514,62.0,206.6,82.2,49.3,0
+B00751,2026-04-23,Cikarang,CKR-L1,Morning,Gear,Supplier E,2.3,819,29.1,232.8,86.5,54.8,0
+B00782,2026-04-27,Karawang ,KRW-L2,night,Bracket,Supplier E,4.0,1229,14.9,212.3,89.9,77.4,0
+B00520,2026-03-17,Karawang,KRW-L2,Morning,Shaft,Supplier B,5.9,740,38.3,256.1,74.3,63.5,0
+B01066,2026-06-11,Karawang ,KRW-L1,afternoon,Shaft,Supplier B,3.9,635,38.5,225.2,88.2,70.2,1
+B01102,2026-06-17,Karawang,KRW-L2,Afternoon,Housing,Supplier A,3.0,528,51.7,199.3,79.8,82.6,0
+B00634,2026-04-04,Surabaya,SBY-L4,Morning,Shaft,Supplier B,5.0,728,36.0,242.5,84.6,75.7,0
+B00587,2026-03-27,cikarang,CKR-L2,Afternoon,Housing,Supplier C,4.2,467,45.1,202.3,81.6,68.5,0
+B01069,2026-06-11,CIKARANG,CKR-L1,Night,Gear,Supplier A,5.8,792,30.0,216.9,91.3,77.0,1
+B01014,2026-06-02,Karawang,KRW-L1,Shift 1,Bracket,Supplier B,3.0,1264,19.6,200.5,83.8,75.8,1
+B00523,2026-03-17,Cikarang,CKR-L4,Afternoon,Housing,Supplier A,15.1,571,45.4,197.3,82.7,72.4,0
+B00358,2026-02-23,Surabaya,SBY-L3,Night,Gear,Supplier B,10.6,822,34.4,237.0,83.7,67.9,0
+B00998,31/05/2026,Karawang,KRW-L4,Afternoon,Bracket,Supplier D,4.4,1368,17.8,,92.1,66.6,0
+B01064,2026-06-11,Surabaya ,SBY-L1,Morning ,Gear,Supplier B,2.1,904,34.8,,84.9,75.9,0
+B00151,2026-01-21,Karawang,KRW-L2,Shift 1,Bracket,Supplier C,7.2,1143,17.7,206.9,86.3,55.9,0
+B00529,2026-03-18,CIKARANG,CKR-L2,Afternoon,Bracket,Supplier B,3.9,1057,19.5,212.5,96.3,66.5,0
+B00181,2026-01-26,Karawang,KRW-L3,night,Gear,Supplier A,7.8,862,33.5,221.3,85.5,57.2,0
+B00292,13/02/2026,Cikarang,CKR-L3,Afternoon,Housing,Supplier C,14.3,520,63.8,193.1,79.7,67.2,0
+B00922,2026-05-19,Surabaya,SBY-L2,Afternoon,Gear,Supplier A,7.2,874,32.7,227.2,81.9,68.8,0
+B00955,2026-05-24,KRW,KRW-L2,Morning,Gear,Supplier A,6.1,754,32.6,223.8,69.9,53.8,1
+B00175,25/01/2026,Karawang,KRW-L2,Shift 3,Housing,Supplier C,3.3,556,54.1,195.1,88.3,55.6,0
+B00786,2026-04-28,Karawang,KRW-L2,Shift 2,Shaft,Supplier E,3.3,665,38.9,247.2,87.1,62.9,0
+B00258,2026-02-08,SBY,SBY-L1,Night,Housing,Supplier E,7.0,511,58.9,193.3,94.6,61.8,1
+B00731,2026-04-18,Surabaya,SBY-L4,Afternoon,Bracket,Supplier D,4.1,1115,19.3,206.1,92.0,76.4,0
+B00909,2026-05-17,Surabaya ,SBY-L1,Afternoon,Housing,Supplier C,3.4,501,56.1,,74.7,85.8,1
+B00022,03/01/2026,Cikarang,CKR-L2,Night,Shaft,Supplier C,1.1,732,33.9,244.9,84.5,60.8,0
+B01192,2026-06-29,SBY,SBY-L1,night,Bracket,Supplier D,3.3,1359,18.8,213.8,75.0,74.8,0
+B01088,2026-06-14,Surabaya,SBY-L1,Afternoon,Bracket,Supplier C,11.5,1323,,206.1,87.3,65.3,0
+B00804,2026-05-01,Surabaya ,SBY-L2,Afternoon,Shaft,Supplier A,6.0,556,36.9,241.8,80.3,80.2,0
+B00482,2026-03-13,Surabaya,SBY-L3,Night,Housing,Supplier D,1.2,497,55.2,212.7,83.6,78.7,0
+B00475,2026-03-12,SURABAYA,SBY-L2,Shift 1,Bracket,Supplier A,9.5,1225,,213.0,77.0,78.6,0
+B00848,07/05/2026,Karawang,KRW-L2,Afternoon,Bracket,Supplier E,1.8,1094,18.6,208.5,77.7,79.7,0
+B00119,2026-01-15,Surabaya,SBY-L3,Morning,Gear,Supplier D,1.6,798,28.9,216.3,93.7,77.3,0
+B00179,2026-01-26,SBY,SBY-L3,Morning,Shaft,Supplier A,3.0,597,34.2,236.5,79.4,73.7,0
+B00933,2026-05-21,Karawang,KRW-L4,morning,Bracket,Supplier B,,1023,17.4,209.8,87.9,73.9,0
+B00338,2026-02-19,KARAWANG,KRW-L1,Morning ,Gear,Supplier B,1.4,740,38.9,241.6,83.5,73.3,0
+B00610,2026-04-01,Surabaya,SBY-L2,morning,Bracket,Supplier E,6.9,1108,17.3,194.7,93.0,90.1,1
+B00298,2026-02-13,Surabaya,SBY-L3,Afternoon,Bracket,Supplier C,2.5,978,17.3,208.5,94.6,86.0,0
+B00934,2026-05-21,Cikarang,CKR-L1,night,Bracket,Supplier E,1.7,1299,,208.0,85.3,72.8,1
+B01142,2026-06-21,surabaya,SBY-L4,Morning,Shaft,Supplier A,7.9,715,39.8,236.3,96.8,62.9,0
+B00110,2026-01-14,Karawang,KRW-L2,Afternoon,Gear,Supplier A,4.8,785,30.1,227.0,89.8,72.9,0
+B00414,2026-03-03,Cikarang,CKR-L2,afternoon,Bracket,Supplier E,3.5,1059,18.7,228.9,69.2,60.9,1
+B01031,2026-06-05,Karawang,KRW-L2,Afternoon,Bracket,Supplier A,10.6,1220,17.3,209.3,75.3,65.2,0
+B01134,2026-06-20,karawang,KRW-L1,Afternoon,Shaft,Supplier D,5.4,614,39.8,258.1,77.4,71.2,1
+B00543,2026-03-20,SURABAYA,SBY-L4,Morning,Shaft,Supplier A,6.5,686,38.6,250.7,80.8,67.2,0
+B01083,2026-06-13,Cikarang ,CKR-L2,Morning,Gear,Supplier A,7.0,791,31.9,233.3,79.4,79.6,0
+B00306,2026-02-14,KRW,KRW-L3,Shift 1,Bracket,Supplier A,2.0,1140,19.8,215.5,96.2,69.2,0
+B00650,2026-04-06,CKR,CKR-L2,Night,Bracket,Supplier D,4.0,1214,16.2,216.7,88.8,74.9,0
+B01027,2026-06-04,Cikarang,CKR-L1,Morning,Shaft,Supplier B,2.9,660,35.2,,89.8,61.5,0
+B01011,2026-06-02,CKR,CKR-L1,Afternoon,Bracket,Supplier E,15.3,1166,18.0,208.2,76.1,59.0,0
+B00969,2026-05-27,Karawang,KRW-L4,night,Housing,Supplier A,8.3,509,59.1,192.3,76.2,67.6,0
+B00021,2026-01-03,SURABAYA,SBY-L4,Afternoon,Bracket,Supplier B,9.0,1313,16.2,203.9,92.1,68.0,0
+B00682,2026-04-11,Cikarang ,CKR-L4,Night,Housing,Supplier C,5.3,418,56.5,195.1,83.5,68.1,0
+B00891,2026-05-15,Surabaya,SBY-L4,Shift 2,Housing,Supplier C,6.1,503,44.7,202.5,94.4,69.3,0
+B00830,2026-05-05,Karawang,KRW-L4,afternoon,Bracket,Supplier A,3.0,1309,17.2,208.6,70.6,54.8,0
+B00102,2026-01-13,Cikarang,CKR-L3,Shift 3,Shaft,Supplier C,6.5,708,35.5,247.1,88.8,62.8,0
+B00140,2026-01-18,Cikarang,CKR-L3,Morning,Shaft,Supplier B,2.4,606,,244.3,86.4,62.4,0
+B00751,2026-04-23,Cikarang,CKR-L1,Morning,Gear,Supplier E,2.3,819,29.1,232.8,86.5,54.8,0
+B00224,03/02/2026,Cikarang,CKR-L1,Morning,Gear,Supplier C,2.8,730,37.3,232.4,95.1,51.5,0
+B01082,2026-06-13,Karawang,KRW-L2,Shift 3,Bracket,Supplier E,1.4,1221,19.4,204.9,86.5,48.8,1
+B00553,2026-03-22,Karawang,KRW-L3,Morning,Gear,Supplier B,1.0,721,29.7,231.9,85.3,82.3,0
+B00394,2026-02-28,Surabaya,SBY-L2,Shift 2,Shaft,Supplier C,2.1,651,39.5,246.0,87.7,70.3,0
+B00461,2026-03-10,Karawang,KRW-L3,Morning,Bracket,Supplier A,4.0,1089,20.1,218.1,90.7,76.2,0
+B00902,2026-05-16,Karawang,KRW-L2,Night,Shaft,Supplier C,5.7,636,34.0,226.7,92.8,60.7,1
+B00827,2026-05-04,Surabaya ,SBY-L4,Morning,Housing,Supplier E,16.9,509,57.9,203.4,90.8,74.8,0
+B00206,2026-01-31,KARAWANG,KRW-L2,Afternoon,Shaft,Supplier A,6.2,615,43.6,242.8,83.9,61.5,0
+B00644,2026-04-06,Cikarang,CKR-L1,Shift 1,Gear,Supplier D,3.6,752,34.1,241.8,80.5,69.5,0
+B00960,2026-05-25,KARAWANG,KRW-L1,night,Gear,Supplier A,3.1,805,32.9,233.4,84.8,73.0,0
+B00589,2026-03-28,CKR,CKR-L2,Shift 1,Shaft,Supplier B,3.1,609,40.8,249.7,81.8,78.2,1
+B00038,2026-01-05,Karawang,KRW-L4,Afternoon,Shaft,Supplier B,7.6,662,43.4,230.5,85.4,54.4,0
+B01044,2026-06-07,Karawang,KRW-L3,Afternoon ,Shaft,Supplier B,2.9,644,35.6,249.5,90.9,70.3,0
+B00361,24/02/2026,Karawang,KRW-L3,Night,Bracket,Supplier D,10.6,1218,18.8,,87.0,62.2,0
+B00856,2026-05-09,Surabaya,SBY-L4,Morning,Gear,Supplier A,3.9,813,36.4,232.8,67.4,86.8,0
+B00574,2026-03-25,Surabaya,SBY-L2,Afternoon,Bracket,Supplier C,1.8,1181,18.4,206.2,89.4,85.5,0
+B01036,2026-06-06,KRW,KRW-L4,afternoon,Bracket,Supplier A,4.3,1098,,212.8,73.8,63.6,0
+B00596,2026-03-30,SBY,SBY-L4,Morning,Bracket,Supplier A,5.3,1111,,214.2,88.2,67.6,0
+B00125,2026-01-16,Cikarang,CKR-L2,Shift 1,Shaft,Supplier D,5.5,622,35.6,,96.2,64.3,0
+B00624,2026-04-02,Surabaya,SBY-L3,Morning,Shaft,Supplier C,-1.0,743,37.3,234.3,98.5,76.5,0
+B00396,2026-02-28,Karawang,KRW-L3,Night,Bracket,Supplier E,11.0,1250,21.2,201.0,92.1,62.3,1
+B00944,2026-05-22,Karawang,KRW-L3,Morning,Bracket,Supplier E,1.8,1330,17.5,210.6,91.6,54.9,0
+B00185,2026-01-27,SBY,SBY-L3,Afternoon,Bracket,Supplier D,11.0,1260,19.3,213.7,73.1,67.5,0
+B00056,2026-01-08,Cikarang,CKR-L4,Morning,Gear,Supplier C,3.3,793,31.4,226.9,86.0,66.0,0
+B00929,2026-05-20,cikarang,CKR-L1,Morning,Gear,Supplier C,,795,27.0,233.7,88.5,63.0,0
+B01055,2026-06-08,Surabaya,SBY-L2,Shift 2,Shaft,Supplier D,4.1,708,,235.1,73.5,79.9,0
+B01135,2026-06-20,Cikarang,CKR-L4,Morning,Housing,Supplier A,2.5,520,49.0,197.2,72.8,69.5,0
+B00166,2026-01-24,Cikarang,CKR-L2,Morning,Shaft,Supplier B,11.5,510,36.3,242.3,92.3,67.7,0
+B01059,2026-06-09,Surabaya,SBY-L2,Morning,Housing,Supplier E,6.1,489,51.2,196.5,86.2,84.6,0
+B00116,2026-01-14,SURABAYA,SBY-L3,Night,Bracket,Supplier E,5.2,1113,,216.7,81.1,79.4,1
+B00936,2026-05-22,Cikarang,CKR-L2,Afternoon,Housing,Supplier B,6.8,527,51.6,201.1,76.2,76.9,0
+B00311,2026-02-16,Karawang,KRW-L3,Night,Bracket,Supplier B,7.6,1181,20.0,203.9,80.8,68.6,0
+B01098,2026-06-16,Cikarang,CKR-L4,Morning,Shaft,Supplier A,5.6,722,34.8,238.3,76.2,72.1,0
+B00476,2026-03-12,SBY,SBY-L4,Afternoon,Shaft,Supplier D,4.1,656,44.8,242.9,91.2,75.7,0
+B00421,2026-03-04,Karawang,KRW-L1,Shift 2,Bracket,Supplier B,5.6,1227,18.2,219.0,95.4,64.0,1
+B00199,2026-01-30,Surabaya,SBY-L3,Morning,Bracket,Supplier A,3.3,1211,15.8,210.1,96.1,68.4,0
+B00555,2026-03-22,Surabaya,SBY-L2,Afternoon ,Bracket,Supplier A,3.0,1181,15.5,210.7,95.3,76.3,0
+B01075,2026-06-12,Surabaya,SBY-L4,Morning,Bracket,Supplier A,10.6,1295,18.8,201.8,86.4,77.0,0
+B00219,2026-02-02,Karawang,KRW-L2,Morning,Gear,Supplier C,7.7,798,30.9,221.6,70.5,58.6,0
+B00212,2026-02-01,Karawang,KRW-L2,Shift 2,Housing,Supplier D,1.2,499,52.4,190.6,84.3,74.3,1
+B00635,2026-04-04,Karawang,KRW-L4,afternoon,Bracket,Supplier C,6.5,1283,16.1,215.0,93.2,73.8,0
+B00787,2026-04-28,Karawang,KRW-L3,Shift 1,Gear,Supplier B,1.2,811,33.5,216.6,77.2,54.5,0
+B00713,2026-04-14,CKR,CKR-L4,Morning,Housing,Supplier B,3.1,522,,201.2,85.9,65.8,0
+B00809,2026-05-01,Cikarang,CKR-L3,Afternoon,Bracket,Supplier D,7.9,951,16.2,206.0,76.6,79.1,0
+B00055,2026-01-07,Surabaya,SBY-L4,Night,Shaft,Supplier A,5.5,616,36.9,232.4,80.2,69.4,0
+B00532,2026-03-18,Surabaya,SBY-L1,Afternoon,Bracket,Supplier A,7.1,1103,19.3,212.0,86.5,71.3,0
+B00859,2026-05-09,Surabaya,SBY-L3,Morning,Housing,Supplier C,5.4,494,59.0,191.2,92.2,74.5,0
+B00649,2026-04-06,Cikarang,CKR-L4,Afternoon,Shaft,Supplier A,11.7,678,45.3,239.9,72.7,67.0,0
+B00815,2026-05-03,Karawang,KRW-L1,Morning,Gear,Supplier A,60.0,767,31.1,233.2,69.5,78.3,0
+B00571,2026-03-25,Surabaya ,SBY-L3,afternoon,Bracket,Supplier C,2.1,1238,16.3,207.9,92.6,79.8,0
+B00688,2026-04-11,Karawang,KRW-L3,Morning,Gear,Supplier D,4.6,708,32.4,233.7,82.0,74.1,0
+B00975,2026-05-27,Cikarang ,CKR-L4,Morning,Shaft,Supplier E,15.2,676,37.4,239.7,92.2,53.7,0
+B00330,2026-02-18,Karawang,KRW-L1,Morning,Shaft,Supplier B,,706,,243.3,91.1,59.4,0
+B00493,14/03/2026,Karawang,KRW-L4,Morning,Housing,Supplier A,15.5,489,62.9,201.6,74.8,58.7,0
+B00824,2026-05-04,Cikarang,CKR-L3,Afternoon,Housing,Supplier A,7.1,516,63.2,199.7,85.2,56.1,0
+B00730,18/04/2026,karawang,KRW-L3,Morning,Bracket,Supplier B,5.3,1084,,223.6,89.0,75.0,0
+B00999,2026-05-31,Karawang,KRW-L4,Afternoon,Bracket,Supplier A,7.7,1309,21.8,201.8,71.1,60.8,0
+B00888,2026-05-15,Surabaya,SBY-L4,Shift 2,Shaft,Supplier E,9.1,574,36.3,242.3,89.8,75.9,0
+B00148,2026-01-21,Karawang,KRW-L1,Morning,Bracket,Supplier C,5.4,1063,15.4,200.4,89.6,60.3,0
+B00255,2026-02-08,Karawang,KRW-L2,Afternoon,Housing,Supplier B,3.7,461,60.9,188.7,89.5,72.9,1
+B00976,2026-05-27,Karawang,KRW-L4,morning,Bracket,Supplier B,3.4,1133,18.0,210.3,87.6,60.0,0
+B00566,2026-03-24,Surabaya,SBY-L1,Morning,Bracket,Supplier A,2.7,1202,18.4,,87.7,78.4,0
+B00393,2026-02-28,Cikarang,CKR-L3,Shift 1,Housing,Supplier A,6.1,510,49.2,207.6,86.4,77.6,0
+B00881,13/05/2026,Karawang,KRW-L2,Morning,Housing,Supplier B,4.2,448,54.8,206.7,77.0,77.1,0
+B01074,2026-06-12,Surabaya ,SBY-L4,Morning ,Shaft,Supplier A,1.4,674,34.6,245.5,90.7,75.8,0
+B00231,2026-02-03,CKR,CKR-L1,Afternoon,Bracket,Supplier C,10.7,1271,16.0,205.4,85.1,72.0,0
+B00717,2026-04-16,KRW,KRW-L3,Afternoon,Bracket,Supplier C,11.9,1193,15.8,209.8,85.6,75.3,0
+B00147,2026-01-20,Cikarang,CKR-L3,Afternoon,Bracket,Supplier C,13.2,1215,19.8,212.9,76.3,77.3,0
+B01178,2026-06-28,Surabaya,SBY-L4,Morning,Shaft,Supplier D,1.8,657,41.6,244.1,82.0,77.0,0
+B00168,2026-01-24,surabaya,SBY-L2,Night,Housing,Supplier C,4.4,507,63.7,198.1,84.6,62.0,0
+B00047,2026-01-07,Surabaya,SBY-L4,Afternoon,Shaft,Supplier D,6.5,686,35.0,242.1,87.4,77.7,0
+B00949,23/05/2026,Karawang,KRW-L2,Afternoon,Gear,Supplier C,12.3,777,32.6,225.9,82.1,68.9,0
+B00599,2026-03-30,Cikarang,CKR-L4,morning,Gear,Supplier C,5.2,656,38.7,219.2,88.6,69.8,0
+B00732,2026-04-18,Karawang,KRW-L4,afternoon,Shaft,Supplier B,11.4,698,41.6,243.8,88.0,68.1,0
+B01078,2026-06-13,Cikarang,CKR-L4,Morning,Bracket,Supplier C,0.5,1097,18.3,205.5,76.4,56.8,0
+B01133,2026-06-20,Surabaya ,SBY-L2,morning,Housing,Supplier A,4.0,570,53.5,197.2,96.2,76.2,0
+B00557,2026-03-22,Karawang,KRW-L3,Night,Shaft,Supplier B,3.6,576,37.2,242.6,82.6,63.5,0
+B00687,2026-04-11,Cikarang ,CKR-L4,Morning,Gear,Supplier B,1.2,815,35.1,231.9,79.7,60.9,0
+B00302,2026-02-14,Surabaya,SBY-L2,Night,Bracket,Supplier B,7.1,1285,17.8,203.4,82.9,51.5,0
+B00400,2026-03-01,SBY,SBY-L4,Morning,Shaft,Supplier A,,627,44.0,223.8,82.7,69.0,0
+B00664,2026-04-08,Cikarang,CKR-L2,Morning,Bracket,Supplier A,3.8,1247,17.6,207.3,78.3,72.7,1
+B00861,10/05/2026,surabaya,SBY-L3,Afternoon,Shaft,Supplier B,5.4,670,31.4,243.1,92.0,69.7,0
+B00652,2026-04-07,Cikarang,CKR-L1,Morning,Housing,Supplier D,10.0,507,48.5,202.5,88.7,76.1,0
+B00163,2026-01-23,Karawang,KRW-L1,Afternoon,Gear,Supplier D,3.8,830,41.9,235.4,79.7,59.6,0
+B00469,2026-03-11,Surabaya,SBY-L4,Night ,Bracket,Supplier A,1.7,1112,17.2,208.7,79.0,76.6,0
+B00978,2026-05-27,SURABAYA,SBY-L2,Afternoon,Shaft,Supplier B,4.9,657,45.7,245.0,76.5,78.1,0
+B00598,2026-03-30,Surabaya,SBY-L1,Shift 2,Shaft,Supplier C,3.9,589,35.5,250.2,81.2,72.8,0
+B01099,2026-06-16,Cikarang,CKR-L1,Shift 1,Bracket,Supplier E,20.6,1155,19.7,217.0,76.1,76.0,0
+B00348,2026-02-22,Cikarang ,CKR-L2,afternoon,Housing,Supplier D,11.2,479,57.9,196.4,83.4,67.2,0
+B00572,2026-03-25,Surabaya,SBY-L3,Afternoon,Gear,Supplier B,5.7,685,30.1,225.4,88.8,59.1,0
+B00281,2026-02-11,CKR,CKR-L3,Shift 2,Bracket,Supplier A,4.7,1075,19.4,207.8,83.5,65.5,0
+B01133,2026-06-20,Surabaya ,SBY-L2,morning,Housing,Supplier A,4.0,570,53.5,197.2,96.2,76.2,0
+B01093,2026-06-15,Surabaya,SBY-L3,Morning,Housing,Supplier A,0.8,506,,207.5,82.1,79.5,0
+B00716,2026-04-15,Karawang,KRW-L3,Morning ,Bracket,Supplier C,1.4,1084,19.3,204.9,90.3,52.7,0
+B00010,2026-01-02,cikarang,CKR-L3,Shift 2,Bracket,Supplier A,1.0,1113,18.9,220.0,86.1,64.3,0
+B01123,2026-06-19,SBY,SBY-L2,night,Bracket,Supplier A,5.5,1119,17.9,206.1,85.7,68.2,0
+B00807,2026-05-01,KARAWANG,KRW-L3,afternoon,Bracket,Supplier D,9.9,1135,18.7,205.8,71.7,56.8,0
+B00271,2026-02-10,Surabaya,SBY-L4,Afternoon,Bracket,Supplier A,5.9,1015,17.2,209.7,82.7,68.5,0
+B01028,2026-06-04,Cikarang,CKR-L4,Morning,Gear,Supplier A,5.4,793,28.7,243.8,89.7,66.9,1
+B00495,14/03/2026,KRW,KRW-L1,Afternoon,Gear,Supplier A,3.0,757,32.6,238.0,83.7,81.8,1
+B00676,2026-04-10,KRW,KRW-L3,Afternoon,Bracket,Supplier A,4.1,1164,18.6,209.5,77.7,58.8,0
+B00286,12/02/2026,CKR,CKR-L4,Afternoon,Housing,Supplier C,8.1,512,50.8,199.4,88.7,66.6,0
+B00542,2026-03-19,Surabaya ,SBY-L2,Afternoon,Housing,Supplier D,6.3,461,57.4,204.9,81.5,68.2,0
+B01026,04/06/2026,surabaya,SBY-L1,Afternoon,Bracket,Supplier D,3.9,1261,15.6,196.5,88.5,63.6,0
+B00742,2026-04-21,Cikarang,CKR-L1,Shift 1,Shaft,Supplier C,7.5,644,39.8,,99.3,54.8,1
+B00445,2026-03-07,CKR,CKR-L2,Afternoon,Bracket,Supplier B,2.7,1290,18.0,203.9,90.4,65.9,0
+B01127,2026-06-19,Surabaya,SBY-L4,Shift 2,Housing,Supplier D,3.8,497,51.7,197.8,87.8,57.7,0
+B00981,2026-05-28,Cikarang,CKR-L1,Shift 1,Shaft,Supplier C,4.6,516,42.9,243.0,84.9,67.8,0
+B01096,2026-06-16,karawang,KRW-L4,Afternoon,Gear,Supplier A,4.3,774,32.0,227.5,85.2,65.6,0
+B00100,13/01/2026,Surabaya,SBY-L1,Morning,Shaft,Supplier C,4.1,554,35.0,229.8,81.3,76.0,0
+B00893,2026-05-15,Karawang,KRW-L2,Afternoon,Housing,Supplier D,2.9,545,,,84.1,54.3,0
+B00496,2026-03-14,Cikarang,CKR-L3,Morning,Bracket,Supplier D,5.5,1150,17.5,212.9,90.3,61.7,0
+B00433,2026-03-06,CKR,CKR-L2,Shift 1,Shaft,Supplier D,1.1,654,41.1,233.8,78.0,70.5,0
+B00143,2026-01-19,Surabaya,SBY-L3,Night,Bracket,Supplier A,4.0,1181,17.6,211.2,75.4,65.4,0
+B01184,28/06/2026,Cikarang,CKR-L4,Shift 1,Shaft,Supplier A,1.7,688,39.8,231.1,89.5,78.3,0
+B00888,2026-05-15,Surabaya,SBY-L4,Shift 2,Shaft,Supplier E,9.1,574,36.3,242.3,89.8,75.9,0
+B00167,2026-01-24,Cikarang,CKR-L3,Afternoon,Shaft,Supplier A,0.7,715,,247.9,94.9,64.9,0
+B00162,2026-01-23,Karawang,KRW-L1,Morning,Bracket,Supplier B,3.8,1192,14.5,207.0,85.2,67.4,0
+B00643,2026-04-05,Karawang,KRW-L4,Night,Shaft,Supplier C,5.3,576,44.3,234.1,81.6,61.8,0
+B00137,2026-01-17,SBY,SBY-L3,Shift 2,Bracket,Supplier B,5.8,1153,17.3,212.9,92.6,70.5,0
+B01153,2026-06-24,Cikarang,CKR-L4,Night,Shaft,Supplier D,6.5,606,44.0,231.3,87.2,69.7,0
+B00017,2026-01-03,Karawang,KRW-L2,Afternoon,Gear,Supplier A,3.4,738,32.0,229.8,77.7,66.7,0
+B00114,2026-01-14,Cikarang,CKR-L1,Afternoon,Bracket,Supplier A,7.1,1205,16.1,223.8,85.9,72.0,1
+B00008,02/01/2026,SURABAYA,SBY-L2,Night,Bracket,Supplier B,8.1,1157,18.9,209.7,80.1,78.7,0
+B00196,2026-01-29,karawang,KRW-L3,Afternoon,Gear,Supplier C,4.8,697,29.3,235.0,83.0,82.6,0
+B00913,2026-05-18,Surabaya,SBY-L2,Morning,Gear,Supplier D,7.8,911,30.7,223.3,81.6,65.0,0
+B00174,2026-01-25,Cikarang,CKR-L3,Afternoon,Bracket,Supplier A,8.4,1291,15.0,209.9,83.5,63.3,0
+B00447,2026-03-08,Cikarang,CKR-L4,Morning,Housing,Supplier B,6.8,453,49.2,-999.0,78.6,68.1,0
+B00101,13/01/2026,Cikarang,CKR-L3,Afternoon,Shaft,Supplier C,9.8,614,42.2,245.0,90.6,74.1,0
+B01080,13/06/2026,Cikarang,CKR-L2,Morning,Bracket,Supplier B,4.7,1167,18.2,199.9,77.0,78.4,0
+B00580,2026-03-26,Cikarang,CKR-L2,Shift 2,Gear,Supplier D,8.1,707,32.7,235.8,86.9,81.1,0
+B00474,2026-03-12,Cikarang,CKR-L1,Morning,Gear,Supplier A,2.0,800,31.8,234.1,78.1,87.5,0
+B00205,2026-01-31,Surabaya,SBY-L3,Morning,Shaft,Supplier B,1.9,626,,240.4,79.0,81.4,0
+B00581,2026-03-26,Cikarang,CKR-L2,Night,Bracket,Supplier C,3.2,1139,19.9,217.7,84.0,63.9,0
+B00157,2026-01-22,Karawang,KRW-L3,night,Bracket,Supplier A,,1169,,205.4,73.4,65.0,0
+B00941,2026-05-22,Karawang,KRW-L1,Morning,Gear,Supplier D,6.3,843,37.3,229.6,84.7,73.6,0
+B01157,2026-06-24,karawang,KRW-L4,Night,Housing,Supplier B,9.8,452,48.4,207.7,77.4,57.6,0
+B00486,13/03/2026,Karawang,KRW-L2,morning,Gear,Supplier C,4.1,786,,223.9,79.9,59.4,1
+B00645,2026-04-06,Karawang,KRW-L2,Shift 3,Shaft,Supplier B,,663,,246.7,76.2,78.1,0
+B01164,2026-06-25,Surabaya,SBY-L2,Morning,Bracket,Supplier E,5.2,1189,18.2,200.8,82.6,72.7,0
+B00712,2026-04-14,Karawang,KRW-L4,Afternoon,Housing,Supplier A,5.6,492,60.2,196.8,78.9,57.7,0
+B00921,19/05/2026,Karawang,KRW-L3,night,Housing,Supplier A,7.0,449,52.1,203.2,82.8,82.6,0
+B01001,2026-05-31,Surabaya,SBY-L2,Morning,Bracket,Supplier B,3.1,1344,18.1,200.3,69.9,58.9,0
+B00779,2026-04-26,Cikarang ,CKR-L4,Shift 1,Housing,Supplier A,5.5,477,,194.9,74.7,54.3,0
+B00004,2026-01-01,Cikarang,CKR-L1,Morning,Gear,Supplier A,5.6,859,26.9,224.9,78.9,63.5,0
+B00378,2026-02-26,Surabaya ,SBY-L2,Afternoon,Bracket,Supplier B,2.8,1281,17.2,213.1,92.4,68.9,0
+B00014,2026-01-03,Karawang,KRW-L4,Afternoon,Bracket,Supplier C,7.1,1391,19.4,213.4,93.1,72.7,0
+B00359,2026-02-23,Surabaya,SBY-L3,afternoon,Shaft,Supplier C,13.1,628,36.0,230.0,94.5,77.1,0
+B00429,05/03/2026,Surabaya,SBY-L2,Morning,Gear,Supplier B,8.9,785,28.5,231.8,92.2,73.3,0
+B00277,11/02/2026,Cikarang,CKR-L2,Afternoon,Housing,Supplier D,2.3,489,63.0,196.8,84.3,72.3,1
+B00267,2026-02-09,Karawang,KRW-L4,Morning,Bracket,Supplier A,3.8,1274,20.2,213.3,87.7,59.0,0
+B00906,2026-05-16,KRW,KRW-L4,Afternoon,Housing,Supplier E,6.3,412,50.4,193.5,96.0,69.9,0
+B01035,2026-06-06,Cikarang,CKR-L2,Morning,Bracket,Supplier B,7.9,1266,19.3,204.5,83.1,79.2,0
+B00230,2026-02-03,KRW,KRW-L2,Morning,Housing,Supplier A,9.6,424,47.7,209.4,104.2,68.7,0
+B01061,2026-06-10,Karawang,KRW-L3,Night ,Bracket,Supplier B,16.8,1333,17.1,216.6,88.5,60.1,0
+B00719,2026-04-16,Surabaya,SBY-L1,Morning,Housing,Supplier A,5.0,524,42.9,198.5,90.3,79.1,1
+B00031,2026-01-04,Surabaya,SBY-L3,morning,Shaft,Supplier B,5.1,710,39.7,235.3,83.3,77.5,0
+B00446,2026-03-07,Karawang ,KRW-L1,Afternoon,Gear,Supplier A,3.6,822,38.1,220.8,91.3,73.7,1
+B00761,2026-04-24,Karawang,KRW-L4,Shift 2,Housing,Supplier B,7.2,527,53.8,197.4,79.2,59.8,0
+B00374,2026-02-25,cikarang,CKR-L4,Morning,Bracket,Supplier A,1.4,1169,,215.1,84.6,67.2,0
+B00871,2026-05-12,KRW,KRW-L3,Morning,Gear,Supplier C,11.7,883,29.0,225.4,86.7,71.8,0
+B00695,2026-04-12,CKR,CKR-L4,Shift 1,Bracket,Supplier C,6.4,1107,19.0,203.4,85.6,63.8,0
+B01058,2026-06-09,Surabaya,SBY-L4,afternoon,Shaft,Supplier C,5.3,587,39.0,242.8,88.6,57.1,0
+B00117,2026-01-15,Karawang,KRW-L3,Afternoon,Shaft,Supplier A,10.6,708,49.5,237.1,83.6,70.6,0
+B00223,2026-02-02,karawang,KRW-L4,Morning,Housing,Supplier B,12.6,473,61.6,196.5,75.9,53.0,0
+B00459,10/03/2026,Cikarang,CKR-L1,Afternoon,Housing,Supplier A,4.0,500,56.7,199.5,90.4,49.4,0
+B00618,2026-04-02,Cikarang,CKR-L2,Shift 2,Bracket,Supplier C,5.8,1210,20.5,-999.0,82.5,65.0,0
+B00400,2026-03-01,SBY,SBY-L4,Morning,Shaft,Supplier A,,627,44.0,223.8,82.7,69.0,0
+B00201,2026-01-30,cikarang,CKR-L3,Shift 1,Housing,Supplier A,1.5,460,62.9,196.8,89.6,70.0,0
+B00550,2026-03-21,Karawang,KRW-L1,Morning,Gear,Supplier A,,690,209.9,244.6,79.0,73.0,1
+B00654,2026-04-07,Karawang,KRW-L3,Afternoon,Bracket,Supplier E,10.0,1196,18.4,211.4,93.0,66.7,0
+B00996,2026-05-31,KARAWANG,KRW-L3,night,Gear,Supplier A,1.6,793,33.6,238.1,82.6,70.2,0
+B00343,2026-02-20,SBY,SBY-L2,Morning,Shaft,Supplier A,5.0,688,40.4,238.6,83.2,67.1,0
+B00035,05/01/2026,Surabaya,SBY-L3,Shift 3,Shaft,Supplier B,4.0,673,50.7,231.9,76.3,75.4,0
+B00632,2026-04-04,Cikarang,CKR-L2,Shift 2,Shaft,Supplier B,1.5,677,37.5,243.6,80.2,61.2,0
+B00006,2026-01-01,Cikarang,CKR-L4,Morning,Housing,Supplier B,9.1,494,55.3,208.7,90.4,67.0,0
+B00109,2026-01-14,Karawang,KRW-L4,Afternoon ,Bracket,Supplier E,6.0,1319,17.5,209.9,87.8,64.6,0
+B00502,2026-03-15,Cikarang ,CKR-L4,afternoon,Gear,Supplier C,16.5,768,26.6,222.4,83.7,58.2,0
+B00392,2026-02-27,Surabaya,SBY-L3,Morning,Housing,Supplier D,2.1,501,50.1,210.4,92.2,74.6,1
+B00991,2026-05-30,CIKARANG,CKR-L1,Morning,Housing,Supplier B,9.4,519,55.8,201.2,87.7,58.0,0
+B00518,2026-03-17,Karawang ,KRW-L3,afternoon,Shaft,Supplier A,5.9,594,40.0,239.3,75.8,71.1,0
+B00480,2026-03-13,Cikarang,CKR-L1,Night,Bracket,Supplier D,3.1,1235,17.4,214.1,89.5,54.4,1
+B00800,2026-04-30,cikarang,CKR-L3,Night,Gear,Supplier B,4.2,795,31.3,222.2,87.9,57.3,0
+B00035,05/01/2026,Surabaya,SBY-L3,Shift 3,Shaft,Supplier B,4.0,673,50.7,231.9,76.3,75.4,0
+B00968,2026-05-27,surabaya,SBY-L4,Shift 3,Shaft,Supplier B,1.9,661,,230.9,86.4,74.9,0
+B00009,2026-01-02,cikarang,CKR-L1,Afternoon,Housing,Supplier B,2.9,407,55.4,198.5,84.5,58.3,0
+B00790,2026-04-28,SBY,SBY-L4,Shift 3,Bracket,Supplier A,2.6,1396,17.3,203.9,86.8,78.3,0
+B00527,2026-03-18,KRW,KRW-L2,Shift 3,Housing,Supplier A,8.2,497,50.5,196.5,84.3,67.3,0
+B00232,2026-02-03,Surabaya,SBY-L3,Afternoon,Bracket,Supplier A,1.0,1361,19.7,203.9,79.3,70.8,0
+B00320,2026-02-17,Cikarang,CKR-L4,Morning,Bracket,Supplier C,1.6,1315,17.9,208.8,78.2,70.5,1
+B00441,2026-03-07,Cikarang,CKR-L1,Night,Bracket,Supplier E,8.5,1211,18.6,212.7,80.0,56.5,0
+B00526,2026-03-18,Karawang ,KRW-L2,Afternoon,Housing,Supplier D,2.6,503,49.5,205.5,72.7,73.6,1
+B00625,2026-04-03,Karawang,KRW-L2,Afternoon,Bracket,Supplier E,2.4,1230,16.7,226.5,75.0,56.6,1
+B00611,2026-04-01,Karawang,KRW-L1,Shift 1,Bracket,Supplier A,3.5,1210,20.2,208.4,78.0,78.3,0
+B00073,2026-01-10,Cikarang,CKR-L1,Afternoon,Bracket,Supplier C,1.8,1090,21.7,208.6,86.7,74.7,1
+B00349,2026-02-22,Surabaya,SBY-L4,Shift 1,Gear,Supplier B,5.5,835,,227.8,75.6,64.4,0
+B01022,03/06/2026,Cikarang,CKR-L3,Afternoon,Bracket,Supplier C,4.9,1240,16.5,203.2,85.6,55.0,0
+B00095,2026-01-12,Karawang,KRW-L3,Night,Shaft,Supplier E,4.4,686,41.9,237.5,81.4,67.9,0
+B00544,2026-03-20,Surabaya,SBY-L4,Morning,Housing,Supplier C,2.2,522,47.0,188.5,88.3,83.4,0
+B00985,2026-05-28,Surabaya,SBY-L3,night,Bracket,Supplier D,2.4,1076,18.9,220.0,82.2,66.6,0
+B01010,2026-06-02,Cikarang,CKR-L2,Shift 2,Bracket,Supplier A,3.3,1215,,214.0,101.1,67.9,0
+B00210,2026-01-31,Cikarang,CKR-L4,Morning,Housing,Supplier B,8.2,562,59.1,196.8,86.9,72.3,0
+B00176,2026-01-25,karawang,KRW-L4,Morning,Housing,Supplier D,6.1,494,61.6,,69.2,63.8,0
+B00481,2026-03-13,Karawang,KRW-L3,Morning,Shaft,Supplier A,6.4,610,,231.9,80.7,70.5,0
+B00282,2026-02-11,Cikarang,CKR-L4,Afternoon,Bracket,Supplier B,2.3,1169,15.6,215.0,84.4,73.8,0
+B00107,2026-01-13,surabaya,SBY-L4,Morning,Bracket,Supplier B,0.3,1050,15.5,213.5,94.4,70.1,0
+B00959,2026-05-24,SBY,SBY-L3,Morning,Bracket,Supplier B,7.8,1153,14.3,213.8,84.8,75.3,0
+B00879,2026-05-13,CKR,CKR-L4,Morning,Shaft,Supplier B,2.2,651,50.9,237.7,69.0,60.6,0
+B00252,2026-02-07,Karawang,KRW-L4,Morning,Bracket,Supplier C,8.2,1313,15.7,204.8,88.7,59.0,0
+B01191,2026-06-29,SBY,SBY-L3,Morning,Gear,Supplier A,2.2,734,35.0,229.9,94.4,80.3,0
+B00390,2026-02-27,Karawang,KRW-L2,Afternoon,Housing,Supplier E,5.7,472,49.6,185.3,76.9,62.5,1
+B00977,2026-05-27,Cikarang,CKR-L1,Morning,Shaft,Supplier C,5.7,706,37.5,232.5,73.9,69.4,0
+B01081,2026-06-13,Cikarang,CKR-L2,Shift 1,Bracket,Supplier B,6.1,1408,17.1,215.2,89.5,61.8,0
+B00328,18/02/2026,Cikarang,CKR-L3,Afternoon,Bracket,Supplier A,3.3,1131,17.3,226.4,89.2,70.5,0
+B01018,2026-06-03,Cikarang,CKR-L4,Night,Shaft,Supplier A,5.2,745,41.2,247.2,77.0,68.9,0
+B00013,2026-01-02,Cikarang,CKR-L1,Afternoon,Bracket,Supplier C,1.6,1174,17.3,208.8,91.5,69.8,0
+B00142,2026-01-19,Karawang ,KRW-L1,Shift 3,Housing,Supplier D,,509,,194.2,91.8,68.6,0
+B00669,2026-04-09,Karawang,KRW-L4,Shift 2,Shaft,Supplier A,5.5,677,40.4,233.2,91.8,71.1,0
+B01165,2026-06-25,Surabaya,SBY-L4,Shift 3,Bracket,Supplier C,2.5,1018,19.3,209.5,77.5,75.2,0
+B00877,2026-05-12,SBY,SBY-L3,Afternoon,Housing,Supplier C,3.3,542,46.8,197.2,88.1,66.0,0
+B00892,2026-05-15,Cikarang,CKR-L1,Morning,Bracket,Supplier A,5.1,1491,18.9,213.6,84.4,68.1,0
+B01090,2026-06-14,Cikarang,CKR-L3,Morning,Bracket,Supplier D,3.3,1327,17.1,218.3,83.5,68.4,0
+B01124,2026-06-19,Karawang,KRW-L3,morning,Housing,Supplier E,1.7,481,56.8,202.4,83.9,46.9,0
+B01032,2026-06-05,Surabaya,SBY-L4,Morning,Housing,Supplier E,6.3,442,54.3,195.3,84.2,80.6,0
+B00214,2026-02-01,Surabaya,SBY-L1,Night,Shaft,Supplier E,8.8,711,40.7,241.6,79.9,81.0,0
+B00217,2026-02-01,Karawang,KRW-L3,Morning,Gear,Supplier C,2.7,685,37.2,232.2,95.5,52.8,0
+B00965,2026-05-25,Karawang,KRW-L2,Shift 2,Bracket,Supplier C,4.3,1145,91.7,206.6,82.4,61.3,0
+B00614,2026-04-01,Cikarang,CKR-L1,Morning,Gear,Supplier B,1.6,685,30.5,245.6,85.6,61.3,1
+B00823,2026-05-04,SBY,SBY-L3,night,Bracket,Supplier A,10.6,1143,17.7,217.9,87.3,74.4,1
+B00423,2026-03-04,Karawang,KRW-L4,Afternoon,Gear,Supplier A,4.7,679,33.9,227.5,72.6,65.5,0
+B00746,2026-04-22,Karawang,KRW-L3,Afternoon,Shaft,Supplier B,8.5,600,30.7,237.1,92.1,66.2,0
+B00568,2026-03-25,Karawang,KRW-L1,Morning,Bracket,Supplier B,9.4,1272,17.9,210.9,88.8,61.3,0
+B00422,2026-03-04,Karawang,KRW-L3,Afternoon,Gear,Supplier D,3.3,854,30.8,223.6,89.8,48.9,0
+B00069,2026-01-09,Surabaya,SBY-L1,Afternoon,Gear,Supplier C,4.0,793,28.8,212.3,87.0,77.4,1
+B00554,2026-03-22,Surabaya,SBY-L3,Morning,Gear,Supplier A,5.6,908,36.2,238.4,88.9,61.8,0
+B00086,2026-01-12,Surabaya,SBY-L2,Morning,Housing,Supplier E,1.9,451,54.5,199.8,72.8,69.7,0
+B00247,2026-02-06,Surabaya,SBY-L2,Morning,Gear,Supplier A,7.2,661,34.0,240.8,89.3,57.1,0
+B00467,2026-03-11,KARAWANG,KRW-L1,Morning,Housing,Supplier D,5.2,495,61.2,216.8,94.2,62.4,0
+B00880,13/05/2026,Surabaya,SBY-L1,Morning,Housing,Supplier A,5.2,479,62.5,203.7,97.6,55.0,0
+B00430,2026-03-05,Cikarang,CKR-L3,Morning,Shaft,Supplier A,7.0,703,35.6,233.4,86.2,58.8,0
+B00418,04/03/2026,Surabaya,SBY-L2,Morning,Bracket,Supplier C,10.1,1145,19.8,213.0,92.4,76.0,0
+B00413,03/03/2026,Surabaya,SBY-L1,afternoon,Bracket,Supplier A,14.3,1375,16.5,206.0,76.8,72.9,0
+B00647,2026-04-06,KRW,KRW-L2,Afternoon,Gear,Supplier B,2.8,799,32.8,231.6,89.3,82.9,0
+B00197,30/01/2026,Surabaya,SBY-L2,Morning,Bracket,Supplier A,1.3,1259,18.8,209.5,70.8,74.8,0
+B00226,2026-02-03,KARAWANG,KRW-L2,Shift 2,Bracket,Supplier A,9.7,1113,16.9,207.1,78.8,71.5,0
+B00729,2026-04-18,Karawang,KRW-L2,Night,Gear,Supplier B,4.7,816,35.7,235.7,83.6,72.9,0
+B00285,2026-02-11,Karawang,KRW-L3,Morning,Shaft,Supplier A,4.0,608,36.9,239.3,83.4,67.2,0
+B00660,2026-04-07,Surabaya,SBY-L2,Shift 2,Bracket,Supplier B,1.7,1238,20.5,209.6,76.0,61.1,0
+B00926,2026-05-20,Karawang,KRW-L3,Shift 1,Gear,Supplier A,9.3,844,37.3,218.7,88.1,65.9,0
+B00112,2026-01-14,Cikarang,CKR-L4,Afternoon,Shaft,Supplier D,6.3,622,39.6,238.7,88.2,73.3,0
+B00545,20/03/2026,Cikarang,CKR-L4,Shift 2,Housing,Supplier C,5.0,487,436.6,194.9,89.2,64.6,0
+B01147,2026-06-22,CIKARANG,CKR-L4,Night,Bracket,Supplier B,3.9,1250,19.5,208.6,80.8,41.3,0
+B00667,2026-04-08,KARAWANG,KRW-L1,Night,Shaft,Supplier A,1.4,548,36.1,247.5,75.0,67.6,0
+B00685,2026-04-11,Surabaya,SBY-L3,Shift 2,Bracket,Supplier B,2.7,1251,20.9,208.4,85.9,79.6,0
+B00818,03/05/2026,Karawang,KRW-L2,Afternoon,Housing,Supplier D,4.3,527,58.2,201.8,91.4,52.0,0
+B00381,2026-02-26,Karawang,KRW-L3,Night,Gear,Supplier B,5.9,805,31.5,,89.1,69.6,0
+B00500,2026-03-15,Surabaya,SBY-L3,Night,Bracket,Supplier D,6.6,1199,,216.1,84.7,74.4,0
+B01173,2026-06-26,CIKARANG,CKR-L2,Afternoon,Gear,Supplier B,9.1,809,35.6,227.6,87.9,71.0,0
+B00974,2026-05-27,Karawang,KRW-L2,Morning,Bracket,Supplier A,5.1,1153,15.1,220.9,79.7,54.5,0
+B00780,2026-04-27,Cikarang,CKR-L2,Morning,Gear,Supplier A,13.6,699,29.5,231.4,77.1,69.1,0
+B00291,2026-02-13,cikarang,CKR-L2,afternoon,Shaft,Supplier A,2.2,691,40.3,240.8,92.6,65.2,0
+B00389,2026-02-27,Surabaya,SBY-L2,Afternoon,Shaft,Supplier C,1.3,582,42.7,238.2,92.4,85.4,0
+B00360,2026-02-24,cikarang,CKR-L3,Morning,Gear,Supplier E,9.1,743,29.5,224.4,90.6,56.4,0
+B00407,2026-03-02,Cikarang,CKR-L4,Night,Bracket,Supplier B,7.6,1091,19.3,218.2,96.1,57.1,0
+B00365,25/02/2026,KRW,KRW-L4,Morning,Shaft,Supplier B,4.5,683,36.6,241.9,86.2,63.2,0
+B00525,2026-03-17,Cikarang,CKR-L4,Night,Gear,Supplier A,3.4,898,32.5,234.0,84.2,51.7,1
+B00575,26/03/2026,Karawang,KRW-L1,Shift 1,Shaft,Supplier C,2.7,680,38.5,235.6,95.5,68.7,1
+B00683,2026-04-11,Karawang,KRW-L1,Night,Gear,Supplier B,3.3,820,33.9,229.6,81.5,55.4,0
+B01056,2026-06-08,Cikarang,CKR-L2,Morning,Shaft,Supplier C,5.3,642,40.5,237.7,87.8,60.4,0
+B00694,2026-04-12,Cikarang,CKR-L3,Morning,Bracket,Supplier A,6.5,1236,,210.1,84.3,77.5,0
+B00705,2026-04-14,Surabaya,SBY-L1,Morning,Bracket,Supplier A,6.0,1236,20.6,212.6,85.3,70.8,0
+B00702,2026-04-13,Cikarang,CKR-L2,Morning,Shaft,Supplier A,3.0,547,46.6,248.9,82.1,61.8,1
+B00113,2026-01-14,Karawang,KRW-L1,morning,Housing,Supplier B,5.9,515,59.2,204.5,87.0,69.3,0
+B00103,2026-01-13,Surabaya,SBY-L3,Morning,Shaft,Supplier A,9.0,559,33.2,245.5,80.2,60.2,0
+B00415,2026-03-03,Karawang,KRW-L3,Morning,Gear,Supplier A,6.2,731,32.9,225.3,82.3,75.3,0
+B00590,2026-03-28,Surabaya,SBY-L1,Shift 1,Housing,Supplier B,3.0,524,51.4,209.2,91.1,68.6,0
+B00191,28/01/2026,Cikarang,CKR-L1,Night,Shaft,Supplier B,3.2,684,38.2,242.7,78.9,62.6,0
+B01161,25/06/2026,KRW,KRW-L2,Morning,Bracket,Supplier C,9.7,1166,17.7,209.5,95.2,75.4,0
+B01006,2026-06-01,Surabaya,SBY-L2,Morning ,Bracket,Supplier A,2.8,1261,19.5,212.4,76.5,60.9,0
+B00741,2026-04-21,KRW,KRW-L3,Afternoon,Gear,Supplier C,7.2,862,31.6,225.8,76.0,59.8,0
+B00053,07/01/2026,surabaya,SBY-L1,Night ,Housing,Supplier D,0.8,482,,194.3,85.0,79.1,1
+B00029,2026-01-04,Surabaya,SBY-L3,Night,Bracket,Supplier A,8.5,1262,16.2,214.6,89.7,77.7,0
+B00066,2026-01-09,Cikarang,CKR-L4,Morning,Gear,Supplier D,10.2,841,,232.6,88.3,53.7,0
+B00875,2026-05-12,Surabaya,SBY-L1,Afternoon,Gear,Supplier A,6.4,839,,232.4,88.4,68.6,0
+B00246,2026-02-06,surabaya,SBY-L3,Afternoon,Bracket,Supplier C,9.9,1310,16.1,219.9,83.2,76.0,1
+B00803,2026-04-30,Surabaya,SBY-L3,Shift 3,Gear,Supplier E,12.3,766,32.4,227.6,83.1,67.8,0
+B00990,2026-05-29,CKR,CKR-L2,night,Bracket,Supplier A,11.2,1238,20.3,205.7,93.8,79.6,0
+B01151,2026-06-24,Surabaya,SBY-L3,Night,Bracket,Supplier D,,1267,17.1,215.2,83.6,66.0,0
+B00844,2026-05-07,Karawang,KRW-L4,afternoon,Gear,Supplier E,5.8,828,33.0,215.4,98.5,71.7,0
+B00595,2026-03-29,Cikarang,CKR-L2,Morning,Bracket,Supplier D,10.5,1275,20.7,211.7,76.0,64.6,0
+B00928,2026-05-20,Surabaya,SBY-L3,night,Shaft,Supplier D,10.8,649,44.0,247.8,85.4,81.4,0
+B00309,2026-02-15,Surabaya,SBY-L3,Shift 2,Shaft,Supplier C,6.1,637,33.0,247.3,78.7,71.3,0
+B00903,2026-05-16,Surabaya ,SBY-L1,morning,Shaft,Supplier A,5.5,714,,,74.6,73.1,0
+B00387,27/02/2026,Cikarang,CKR-L4,afternoon,Housing,Supplier A,2.9,427,,202.9,83.0,54.0,0
+B00872,2026-05-12,Surabaya,SBY-L4,Night,Housing,Supplier A,2.5,504,50.2,193.0,101.5,80.6,0
+B00355,2026-02-23,Karawang,KRW-L3,Shift 3,Housing,Supplier A,6.2,552,64.0,198.8,85.4,61.6,0
+B00059,08/01/2026,CIKARANG,CKR-L3,Afternoon,Gear,Supplier E,5.4,886,27.0,235.2,75.0,53.3,0
+B00160,2026-01-23,Cikarang ,CKR-L2,Morning,Housing,Supplier B,2.1,508,58.3,,95.7,64.8,0
+B00187,2026-01-27,KRW,KRW-L2,Afternoon,Bracket,Supplier C,18.3,1325,18.7,210.0,78.1,58.6,0
+B00245,2026-02-06,CKR,CKR-L4,Afternoon,Housing,Supplier B,0.4,459,51.3,200.7,79.9,65.1,0
+B01079,2026-06-13,Surabaya,SBY-L2,Night,Bracket,Supplier C,6.8,1401,20.2,218.1,89.4,70.0,0
+B00076,2026-01-10,Cikarang,CKR-L4,Night,Gear,Supplier B,3.6,856,33.1,233.3,87.1,70.6,0
+B00158,22/01/2026,SURABAYA,SBY-L2,Afternoon,Housing,Supplier C,11.5,476,53.3,194.8,80.3,63.8,0
+B00127,2026-01-16,Karawang ,KRW-L2,Morning,Bracket,Supplier A,1.7,1136,16.3,,85.7,53.0,0
+B00745,2026-04-22,Karawang ,KRW-L3,Morning ,Gear,Supplier E,3.8,836,258.4,244.0,92.1,63.7,1
+B00724,2026-04-17,SBY,SBY-L3,Morning,Bracket,Supplier B,8.1,1120,20.6,209.6,71.9,81.4,0
+B00323,2026-02-17,Cikarang,CKR-L1,Afternoon,Bracket,Supplier A,4.1,1191,18.5,220.5,83.4,72.2,1
+B00874,12/05/2026,Surabaya,SBY-L3,Afternoon,Gear,Supplier C,6.8,849,31.9,232.0,94.1,56.0,0
+B01077,2026-06-13,SBY,SBY-L3,Night,Housing,Supplier E,2.5,574,62.9,203.4,83.4,57.2,0
+B00805,2026-05-01,Surabaya,SBY-L3,Night,Gear,Supplier A,4.7,698,33.2,225.8,81.3,60.0,0
+B00213,2026-02-01,surabaya,SBY-L2,Shift 1,Gear,Supplier A,3.5,775,28.6,237.6,91.0,83.7,0
+B00778,2026-04-26,Surabaya ,SBY-L4,Morning,Shaft,Supplier B,2.1,670,40.6,231.0,86.0,69.9,0
+B00104,2026-01-13,Surabaya,SBY-L3,Afternoon,Bracket,Supplier C,12.1,1127,,214.4,89.1,75.0,0
+B00754,2026-04-23,Karawang,KRW-L2,Afternoon,Shaft,Supplier B,3.9,593,35.1,244.6,87.0,81.0,0
+B00995,2026-05-30,Surabaya,SBY-L3,Morning,Bracket,Supplier B,12.2,1107,,216.2,83.4,80.2,0
+B01009,2026-06-01,Cikarang,CKR-L4,Afternoon,Shaft,Supplier C,0.9,677,33.8,239.6,92.3,68.3,0
+B00846,2026-05-07,Surabaya,SBY-L4,morning,Housing,Supplier B,4.8,469,54.4,207.2,84.2,68.4,0
+B00695,2026-04-12,CKR,CKR-L4,Shift 1,Bracket,Supplier C,6.4,1107,19.0,203.4,85.6,63.8,0
+B00521,17/03/2026,CIKARANG,CKR-L4,Shift 2,Bracket,Supplier A,3.5,1210,14.8,209.1,96.9,46.7,0
+B01160,2026-06-25,SURABAYA,SBY-L3,Shift 2,Bracket,Supplier C,6.4,1276,20.7,210.8,99.8,63.7,0
+B00967,2026-05-27,KRW,KRW-L2,afternoon,Shaft,Supplier A,5.1,672,41.7,245.7,85.5,69.3,0
+B00771,2026-04-26,Karawang ,KRW-L1,Afternoon,Gear,Supplier A,2.0,714,34.7,236.4,86.5,58.3,0
+B00229,2026-02-03,CIKARANG,CKR-L2,night,Gear,Supplier D,3.1,745,,233.7,77.7,76.0,0
+B00750,2026-04-23,Cikarang,CKR-L1,night,Housing,Supplier D,5.7,473,63.6,207.0,85.7,56.3,0
+B00274,2026-02-10,Karawang,KRW-L1,Night,Bracket,Supplier D,7.3,1132,18.4,209.6,94.2,72.2,0
+B00876,2026-05-12,Karawang,KRW-L1,Night,Bracket,Supplier A,4.5,1261,15.8,206.2,86.0,59.7,0
+B00183,2026-01-26,Cikarang,CKR-L1,Morning,Bracket,Supplier B,0.7,1253,,205.4,81.3,64.5,0
+B01024,2026-06-03,Karawang ,KRW-L3,Afternoon,Bracket,Supplier A,3.6,1151,18.9,211.4,92.2,49.9,0
+B01043,2026-06-06,Cikarang ,CKR-L2,Morning ,Gear,Supplier B,1.9,905,32.0,,82.5,76.6,0
+B00198,2026-01-30,Cikarang,CKR-L4,Night,Gear,Supplier B,9.1,841,30.9,225.5,85.3,67.4,0
+B00794,2026-04-29,Surabaya,SBY-L3,Shift 1,Gear,Supplier B,4.5,677,30.3,233.1,84.4,63.1,0
+B00670,2026-04-09,Karawang,KRW-L2,night,Gear,Supplier A,11.4,780,31.8,227.5,70.9,60.6,0
+B00463,10/03/2026,Cikarang,CKR-L2,Afternoon,Housing,Supplier C,7.8,439,62.2,204.9,91.8,62.6,0
+B00452,2026-03-08,KRW,KRW-L2,Morning,Shaft,Supplier A,2.7,595,31.6,241.6,80.5,66.8,0
+B00090,2026-01-12,cikarang,CKR-L1,Night,Housing,Supplier C,3.8,569,48.2,200.5,90.3,73.2,1
+B01177,2026-06-27,Surabaya,SBY-L3,Night,Housing,Supplier B,10.4,446,45.9,193.4,88.5,71.5,0
+B01119,2026-06-19,Surabaya,SBY-L3,Morning,Gear,Supplier A,5.0,864,34.1,231.4,91.1,79.3,0
+B00487,13/03/2026,Surabaya,SBY-L4,Night,Housing,Supplier A,5.3,567,52.8,190.5,84.8,65.5,0
+B00051,2026-01-07,Cikarang,CKR-L3,Morning,Gear,Supplier D,8.2,764,27.4,221.9,84.9,67.1,0
+B00700,2026-04-13,Surabaya,SBY-L2,morning,Housing,Supplier B,2.2,507,61.7,209.8,91.7,78.9,0
+B00854,2026-05-09,Karawang,KRW-L2,Night,Shaft,Supplier A,6.0,558,37.6,250.7,84.4,74.0,0
+B00416,2026-03-03,SURABAYA,SBY-L4,Morning,Housing,Supplier D,16.0,497,53.9,195.1,99.0,65.0,0
+B00677,2026-04-10,Karawang,KRW-L2,Shift 1,Gear,Supplier C,4.4,856,,237.7,88.9,75.0,1
+B00367,25/02/2026,Surabaya,SBY-L1,Shift 1,Shaft,Supplier E,8.8,667,36.1,246.3,87.3,88.4,0
+B00535,19/03/2026,Cikarang,CKR-L2,night,Shaft,Supplier C,,564,48.2,237.6,87.9,66.8,0
+B00831,2026-05-05,CIKARANG,CKR-L3,Shift 2,Bracket,Supplier B,4.2,1276,19.9,207.6,71.2,52.3,0
+B00235,2026-02-04,Cikarang,CKR-L3,morning,Shaft,Supplier C,2.8,524,40.4,235.2,84.6,67.2,0
+B00490,2026-03-13,Cikarang,CKR-L2,Morning,Housing,Supplier A,8.7,464,57.2,189.2,70.3,56.8,0
+B00681,2026-04-11,Karawang,KRW-L4,morning,Bracket,Supplier E,4.1,1110,16.6,205.8,79.9,76.4,0
+B01041,2026-06-06,KARAWANG,KRW-L1,Afternoon,Housing,Supplier C,4.6,535,49.3,191.0,85.8,72.9,1
+B00868,2026-05-11,Cikarang,CKR-L2,Morning,Housing,Supplier E,3.6,451,,194.1,88.6,63.7,0
+B00582,27/03/2026,Surabaya,SBY-L3,Night,Shaft,Supplier A,17.1,578,43.5,234.2,95.8,66.9,0
+B00402,2026-03-01,Cikarang,CKR-L2,afternoon,Bracket,Supplier A,6.4,1197,18.9,207.2,83.2,71.5,0
+B00699,2026-04-13,surabaya,SBY-L1,Morning,Housing,Supplier C,2.2,433,59.8,,81.3,68.4,0
+B00738,2026-04-20,Surabaya,SBY-L4,Shift 1,Bracket,Supplier C,4.1,1336,17.2,202.9,83.2,65.0,0
+B00439,07/03/2026,Surabaya,SBY-L4,Night,Housing,Supplier A,9.0,550,44.0,212.1,79.3,68.2,0
+B00528,2026-03-18,Karawang,KRW-L4,Shift 2,Gear,Supplier B,4.0,751,30.7,238.6,85.2,76.3,1
+B01034,2026-06-05,Cikarang,CKR-L1,Morning,Bracket,Supplier B,5.6,1172,17.6,208.1,88.6,56.9,0
+B00718,2026-04-16,Cikarang,CKR-L2,Shift 2,Gear,Supplier A,8.8,855,,-999.0,87.7,65.8,0
+B00133,2026-01-17,Cikarang,CKR-L1,Afternoon,Bracket,Supplier B,6.5,955,16.6,219.3,93.3,53.7,0
+B00739,20/04/2026,KRW,KRW-L2,Afternoon,Housing,Supplier C,,520,53.7,212.8,82.8,72.1,0
+B00030,2026-01-04,Surabaya,SBY-L3,Shift 3,Shaft,Supplier D,2.4,573,44.3,,100.1,70.1,1
+B00640,05/04/2026,Karawang,KRW-L1,Morning,Shaft,Supplier E,1.8,651,36.5,225.8,87.5,73.4,1
+B00239,2026-02-05,Surabaya,SBY-L2,Morning,Housing,Supplier D,7.1,482,56.5,196.8,85.9,87.9,0
+B00324,2026-02-17,Cikarang ,CKR-L1,night,Shaft,Supplier A,2.5,641,36.9,242.4,88.0,75.6,0
+B00629,2026-04-03,Karawang,KRW-L1,Morning,Housing,Supplier A,5.4,526,54.4,203.4,82.9,54.6,0
+B01168,2026-06-26,Cikarang,CKR-L4,Shift 2,Bracket,Supplier A,2.6,1118,16.9,207.8,89.8,80.3,0
+B00770,2026-04-25,Cikarang,CKR-L4,Afternoon,Bracket,Supplier A,3.9,1309,15.0,212.4,89.0,80.7,0
+B01190,29/06/2026,Cikarang,CKR-L2,Afternoon,Housing,Supplier C,6.6,474,59.4,189.9,78.7,61.1,0
+B01132,2026-06-20,KRW,KRW-L1,Afternoon,Bracket,Supplier E,4.7,1055,16.2,213.0,75.7,67.4,0
+B01021,2026-06-03,Karawang,KRW-L4,Shift 3,Shaft,Supplier C,9.6,613,38.4,242.3,81.2,57.0,0
+B00380,2026-02-26,Karawang,KRW-L2,Afternoon ,Shaft,Supplier B,7.3,599,42.9,237.4,77.8,73.1,0
+B00748,2026-04-23,Cikarang,CKR-L4,Morning ,Gear,Supplier D,7.0,795,,228.4,80.4,60.9,0
+B00351,2026-02-22,Cikarang ,CKR-L4,Afternoon,Housing,Supplier D,6.5,548,56.9,,77.4,65.5,0
+B00052,2026-01-07,Cikarang,CKR-L3,Night,Bracket,Supplier E,3.5,1194,16.5,215.8,87.3,54.7,0
+B00508,2026-03-16,SURABAYA,SBY-L1,Night ,Gear,Supplier A,7.2,791,29.3,232.1,83.7,73.9,1
+B01038,2026-06-06,Surabaya,SBY-L2,Shift 2,Bracket,Supplier B,4.6,1117,20.7,219.6,73.0,72.5,1
+B00576,2026-03-26,Karawang ,KRW-L4,Night,Shaft,Supplier D,0.7,550,38.3,242.8,103.2,60.7,1
+B00234,2026-02-04,CKR,CKR-L3,Afternoon,Bracket,Supplier D,1.1,1325,,,82.2,63.9,1
+B00744,22/04/2026,Surabaya,SBY-L3,night,Shaft,Supplier B,3.7,648,41.6,234.8,92.6,59.6,0
+B00479,2026-03-13,Karawang,KRW-L1,Morning,Gear,Supplier E,5.4,744,34.2,214.1,87.0,56.9,1
+B01000,2026-05-31,Surabaya,SBY-L4,Night,Shaft,Supplier C,0.3,688,40.9,238.6,77.8,58.4,0
+B00194,2026-01-29,CKR,CKR-L1,Night ,Gear,Supplier C,4.4,810,29.5,234.4,86.0,74.0,0
+B00405,2026-03-02,Karawang,KRW-L3,Afternoon,Bracket,Supplier E,2.4,1250,23.2,206.0,73.3,55.1,0
+B00884,14/05/2026,Cikarang,CKR-L2,Afternoon,Gear,Supplier B,1.6,857,29.7,230.9,81.8,59.8,0
+B00488,2026-03-13,Cikarang,CKR-L1,Night,Gear,Supplier A,4.2,850,31.0,230.4,89.1,69.8,0
+B01049,2026-06-08,Surabaya,SBY-L4,Shift 1,Housing,Supplier A,1.7,551,62.8,204.8,87.8,77.5,0
+B00472,2026-03-12,cikarang,CKR-L4,Shift 3,Shaft,Supplier C,7.0,698,,232.9,75.7,66.4,0
+B00257,2026-02-08,cikarang,CKR-L2,Morning,Gear,Supplier B,5.6,759,31.2,222.9,77.4,59.2,0
+B00895,2026-05-15,Surabaya,SBY-L4,Night,Bracket,Supplier E,2.3,1177,15.1,210.1,88.8,68.4,0
+B00458,2026-03-10,Karawang,KRW-L4,Morning,Bracket,Supplier C,4.8,1134,18.1,205.9,77.0,64.3,0
+B00139,2026-01-18,Surabaya,SBY-L2,Morning,Shaft,Supplier E,4.5,704,37.8,244.2,88.7,71.2,0
+B00492,2026-03-14,Surabaya,SBY-L4,Morning,Shaft,Supplier A,5.4,669,48.6,239.5,91.3,76.6,0
+B00579,26/03/2026,Surabaya,SBY-L2,Morning,Bracket,Supplier A,5.7,1411,18.2,203.1,88.0,76.3,0
+B00707,2026-04-14,Cikarang,CKR-L1,Afternoon,Gear,Supplier B,2.1,890,35.0,231.8,85.0,78.9,1
+B00207,2026-01-31,Surabaya,SBY-L3,Morning,Bracket,Supplier A,7.8,1137,17.1,217.8,80.6,82.0,0
+B00849,2026-05-08,Karawang,KRW-L4,Morning,Housing,Supplier D,9.8,553,56.9,197.9,86.2,70.2,0
+B01071,2026-06-12,Karawang,KRW-L2,Night,Housing,Supplier D,7.5,536,,209.1,89.2,67.9,0
+B00001,01/01/2026,Surabaya,SBY-L4,Afternoon,Bracket,Supplier C,2.9,1233,18.0,210.7,82.0,77.3,0
+B00227,2026-02-03,Cikarang,CKR-L2,Shift 1,Housing,Supplier A,3.2,502,55.9,201.3,70.0,62.6,0
+B00250,2026-02-07,Cikarang ,CKR-L1,Morning,Shaft,Supplier A,6.9,695,,243.0,82.9,61.3,0
+B00890,2026-05-15,SURABAYA,SBY-L4,Shift 1,Housing,Supplier D,11.1,417,67.7,197.7,76.7,68.0,0
+B00706,2026-04-14,Surabaya,SBY-L1,morning,Bracket,Supplier B,1.9,1214,14.5,208.3,91.8,58.6,0
+B00980,2026-05-27,Surabaya,SBY-L4,Morning,Gear,Supplier C,4.1,906,31.8,229.5,83.1,70.8,0
+B01030,2026-06-05,surabaya,SBY-L3,Night,Shaft,Supplier A,12.7,713,41.7,239.6,84.1,87.3,0
+B00284,2026-02-11,Cikarang,CKR-L4,afternoon,Gear,Supplier B,3.7,671,29.4,219.8,77.8,83.8,0
+B00314,2026-02-16,Karawang,KRW-L1,Afternoon,Bracket,Supplier B,6.1,1093,18.6,222.6,87.9,66.1,1
+B00597,2026-03-30,Karawang,KRW-L1,Morning,Housing,Supplier E,19.7,525,61.2,206.5,76.1,92.3,0
+B00060,2026-01-08,cikarang,CKR-L2,Morning,Shaft,Supplier C,14.2,614,34.5,231.0,94.0,69.3,0
+B00048,2026-01-07,Cikarang,CKR-L1,Afternoon,Bracket,Supplier D,11.4,1319,19.6,214.5,80.7,67.8,0
+B01146,2026-06-22,KRW,KRW-L1,Afternoon,Bracket,Supplier A,1.5,1408,18.8,214.9,96.8,65.6,0
+B01103,2026-06-17,Surabaya ,SBY-L4,Morning,Bracket,Supplier E,1.5,1163,20.6,215.6,86.0,78.0,1
+B00987,2026-05-29,Karawang,KRW-L3,Night,Bracket,Supplier D,7.3,1149,,217.3,99.0,61.5,1
+B00970,2026-05-27,Karawang,KRW-L1,night,Shaft,Supplier D,4.7,679,43.5,,82.6,67.3,1
+B01182,2026-06-28,Surabaya,SBY-L1,Afternoon,Gear,Supplier A,3.8,784,27.5,234.8,90.4,74.6,0
+B01169,2026-06-26,Cikarang,CKR-L1,Morning,Bracket,Supplier D,2.1,1058,17.2,198.8,94.7,54.7,0
+B00759,2026-04-24,SURABAYA,SBY-L3,night,Bracket,Supplier C,3.1,1037,81.9,205.1,94.5,74.1,0
+B00979,2026-05-27,Cikarang,CKR-L2,Shift 2,Gear,Supplier A,6.6,741,30.3,233.0,82.9,53.0,0
+B01136,2026-06-20,Karawang,KRW-L3,Morning,Bracket,Supplier A,3.8,1165,18.5,202.0,84.9,68.1,0
+B00313,2026-02-16,Cikarang,CKR-L4,Afternoon,Bracket,Supplier A,2.6,1277,14.4,212.8,94.3,69.0,0
+B00092,2026-01-12,Karawang,KRW-L4,Night,Housing,Supplier B,5.2,523,59.3,199.3,82.9,62.7,0
+B00722,2026-04-17,Karawang,KRW-L2,Morning,Shaft,Supplier D,4.2,669,42.7,239.4,83.1,55.1,0
+B00735,2026-04-19,Surabaya,SBY-L3,Afternoon,Gear,Supplier E,18.6,847,30.9,236.7,91.6,68.1,0
+B00812,2026-05-02,Karawang,KRW-L2,Afternoon,Bracket,Supplier A,0.4,1138,15.8,214.7,74.5,57.0,0
+B00460,10/03/2026,SBY,SBY-L1,Morning,Housing,Supplier D,2.2,445,,201.4,74.8,82.9,1
+B01149,2026-06-23,Cikarang,CKR-L2,Shift 1,Housing,Supplier D,5.1,492,52.4,190.3,86.1,46.4,0
+B00850,2026-05-08,Cikarang,CKR-L1,Afternoon ,Shaft,Supplier A,13.3,547,35.7,233.3,90.7,71.6,0
+B00384,2026-02-26,Surabaya ,SBY-L4,Afternoon,Housing,Supplier B,7.5,485,54.4,193.3,100.4,72.4,0
+B00018,2026-01-03,CKR,CKR-L4,Morning,Gear,Supplier C,5.5,832,31.0,236.3,81.1,62.9,0
+B00956,2026-05-24,Karawang,KRW-L2,Afternoon,Bracket,Supplier A,4.5,1000,17.9,201.4,89.3,58.6,0
+B01197,2026-06-30,Surabaya ,SBY-L1,Night,Housing,Supplier A,15.5,517,57.3,200.7,86.9,78.7,0
+B01067,2026-06-11,Karawang,KRW-L1,Shift 2,Bracket,Supplier C,2.6,1036,18.0,196.6,99.0,52.0,0
+B00988,2026-05-29,Surabaya,SBY-L3,Shift 2,Bracket,Supplier A,7.2,1206,107.9,,91.3,56.3,0
+B01015,02/06/2026,Cikarang,CKR-L2,Morning,Shaft,Supplier C,6.8,689,36.5,242.7,86.3,75.5,0
+B01186,2026-06-29,Cikarang,CKR-L1,Morning ,Gear,Supplier E,0.8,833,30.7,234.4,83.7,78.8,1
+B01159,2026-06-25,Cikarang,CKR-L4,Morning,Housing,Supplier A,12.0,546,62.6,,87.6,59.7,0
+B00126,2026-01-16,Karawang,KRW-L3,Morning,Shaft,Supplier A,5.6,743,43.1,243.0,78.7,57.1,0
+B00512,16/03/2026,Karawang,KRW-L4,morning,Housing,Supplier A,5.1,552,53.5,196.5,88.8,57.5,0
+B00077,2026-01-10,Karawang,KRW-L3,Night,Gear,Supplier A,2.2,843,30.7,231.7,88.5,74.5,0
+B00931,2026-05-21,Cikarang,CKR-L4,Night,Gear,Supplier A,0.9,879,33.6,235.3,88.5,64.0,1
+B00142,2026-01-19,Karawang ,KRW-L1,Shift 3,Housing,Supplier D,,509,,194.2,91.8,68.6,0
+B00586,2026-03-27,Surabaya,SBY-L3,afternoon,Shaft,Supplier B,5.8,607,40.6,,87.3,84.9,0
+B00819,2026-05-03,Surabaya,SBY-L4,Morning,Gear,Supplier D,8.3,821,31.2,223.0,74.0,49.5,0
+B01187,2026-06-29,Karawang,KRW-L3,Morning ,Bracket,Supplier A,4.4,1184,17.3,207.1,77.5,76.0,0
+B00788,2026-04-28,Karawang,KRW-L2,Shift 2,Housing,Supplier B,0.4,478,44.8,194.1,78.2,56.8,0
+B00556,2026-03-22,Surabaya,SBY-L2,Morning,Shaft,Supplier A,9.5,740,43.8,240.0,78.9,73.9,0
+B01057,2026-06-08,Cikarang,CKR-L3,Night,Bracket,Supplier B,5.8,1152,20.4,209.7,83.4,73.4,0
+B00016,2026-01-03,Karawang,KRW-L4,Shift 1,Bracket,Supplier D,9.4,1139,18.4,217.6,91.1,67.3,0
+B00436,06/03/2026,Cikarang,CKR-L2,Morning,Bracket,Supplier D,2.4,1203,18.9,,75.5,59.9,0
+B00499,2026-03-15,cikarang,CKR-L1,afternoon,Gear,Supplier B,3.9,759,32.7,226.5,75.6,86.4,0
+B00620,2026-04-02,Surabaya,SBY-L2,Morning,Bracket,Supplier E,7.1,1316,15.8,206.5,87.1,82.9,0
+B00451,08/03/2026,Surabaya,SBY-L4,Shift 3,Bracket,Supplier C,4.3,1311,18.7,204.4,88.4,69.0,0
+B00767,2026-04-25,Karawang,KRW-L2,Morning,Shaft,Supplier A,2.1,703,37.2,241.2,88.2,72.5,0
+B00036,05/01/2026,Karawang,KRW-L1,Morning,Bracket,Supplier A,9.1,990,17.8,214.3,83.5,59.4,0
+B00948,2026-05-23,Cikarang ,CKR-L4,Afternoon,Bracket,Supplier A,4.3,1151,16.3,209.7,78.4,56.5,0
+B00982,2026-05-28,Cikarang,CKR-L4,night,Bracket,Supplier D,3.6,1109,17.7,208.7,82.3,67.4,0
+B00242,2026-02-06,Cikarang,CKR-L4,Afternoon,Gear,Supplier A,1.1,673,,225.8,88.8,95.0,0
+B00530,2026-03-18,Cikarang ,CKR-L2,Night,Shaft,Supplier A,3.3,652,43.8,241.2,96.7,63.8,0
+B00344,2026-02-20,Surabaya,SBY-L2,Morning,Bracket,Supplier D,4.0,1241,17.9,213.7,84.1,74.5,0
+B00887,2026-05-15,Surabaya,SBY-L1,Morning ,Bracket,Supplier B,1.9,1214,21.4,217.8,76.4,65.1,0
+B00507,2026-03-16,SBY,SBY-L3,morning,Shaft,Supplier A,8.7,657,40.4,239.0,87.6,67.8,0
+B00595,2026-03-29,Cikarang,CKR-L2,Morning,Bracket,Supplier D,10.5,1275,20.7,211.7,76.0,64.6,0
+B00216,2026-02-01,Surabaya,SBY-L2,Morning,Shaft,Supplier C,8.0,627,47.1,240.1,77.5,69.7,0
+B00209,2026-01-31,Surabaya,SBY-L4,Afternoon,Bracket,Supplier C,1.1,1352,17.5,211.7,99.4,71.6,0
+B00946,2026-05-23,cikarang,CKR-L4,Afternoon,Bracket,Supplier A,5.1,1245,16.8,214.9,79.8,61.6,0
+B00065,2026-01-09,Karawang,KRW-L4,afternoon,Housing,Supplier D,3.0,575,61.5,198.2,103.8,71.8,0
+B00011,2026-01-02,Surabaya,SBY-L1,Night,Bracket,Supplier B,12.5,1452,18.6,205.9,84.4,67.5,0
+B00253,2026-02-08,Surabaya,SBY-L2,Morning,Bracket,Supplier D,1.7,1337,19.1,209.7,95.5,62.9,0
+B00604,2026-03-31,surabaya,SBY-L3,Morning,Shaft,Supplier C,6.3,559,37.9,244.6,74.1,73.7,0
+B00806,2026-05-01,Karawang,KRW-L2,Morning,Bracket,Supplier B,3.3,1300,18.8,211.2,66.3,82.2,0
+B01125,2026-06-19,Surabaya ,SBY-L4,Night,Gear,Supplier C,2.1,813,39.5,230.3,82.1,59.8,0
+B00315,2026-02-17,Cikarang,CKR-L1,Morning,Housing,Supplier A,5.7,556,58.8,199.7,97.3,56.3,0
+B00519,2026-03-17,Surabaya,SBY-L2,Morning,Shaft,Supplier E,6.4,661,40.5,240.3,95.7,58.0,0
+B00466,2026-03-11,Surabaya,SBY-L1,Afternoon ,Bracket,Supplier A,4.1,1158,19.5,211.0,95.5,65.1,0
+B00932,2026-05-21,CIKARANG,CKR-L3,Night ,Housing,Supplier A,4.8,523,48.2,202.4,90.3,80.0,0
+B00964,2026-05-25,Surabaya,SBY-L1,Afternoon,Shaft,Supplier B,5.1,704,38.1,242.5,80.7,64.7,0
+B00843,2026-05-06,Surabaya,SBY-L3,Morning,Housing,Supplier D,1.6,501,55.6,199.5,84.1,71.9,0
+B00368,25/02/2026,Karawang,KRW-L3,Afternoon,Bracket,Supplier A,7.3,1092,19.4,210.7,93.4,61.2,0
+B00146,2026-01-20,Cikarang,CKR-L4,afternoon,Bracket,Supplier C,2.7,1413,19.4,208.1,80.3,71.1,0
+B00363,2026-02-24,Surabaya,SBY-L1,Shift 2,Gear,Supplier C,0.3,714,28.1,230.6,101.4,67.4,0
+B00631,04/04/2026,Karawang,KRW-L4,Shift 1,Housing,Supplier C,4.1,532,50.5,197.9,99.2,45.8,0
+B00091,2026-01-12,Surabaya ,SBY-L4,Morning ,Bracket,Supplier D,7.1,1164,15.9,215.0,81.6,59.9,0
+B00322,2026-02-17,Cikarang,CKR-L1,Afternoon,Shaft,Supplier C,16.6,590,39.8,233.3,89.9,68.3,0
+B00186,2026-01-27,Surabaya,SBY-L3,Afternoon,Housing,Supplier B,7.7,473,57.8,198.7,74.6,70.6,0
+B00925,2026-05-20,Karawang,KRW-L2,Afternoon,Shaft,Supplier B,10.4,704,33.5,240.2,82.9,63.4,0
+B00869,2026-05-11,Karawang,KRW-L1,Afternoon,Gear,Supplier A,13.1,784,33.6,242.7,72.3,70.4,0
+B00757,2026-04-24,Cikarang,CKR-L1,Afternoon,Gear,Supplier D,8.6,714,34.9,232.8,83.3,65.8,0
+B00120,2026-01-15,Karawang,KRW-L3,Afternoon,Gear,Supplier E,0.7,776,32.3,233.3,90.6,74.9,0
+B01063,2026-06-10,Surabaya,SBY-L4,Morning,Housing,Supplier B,13.9,500,59.5,201.5,94.9,71.2,0
+B00841,2026-05-06,Surabaya,SBY-L3,Afternoon,Housing,Supplier A,7.5,537,56.9,201.7,80.2,62.0,0
+B00494,2026-03-14,karawang,KRW-L4,Morning,Bracket,Supplier D,6.4,1241,15.5,213.8,92.6,51.0,0
+B00444,07/03/2026,Cikarang,CKR-L1,Morning,Housing,Supplier E,8.4,504,52.9,204.1,91.0,61.1,0
+B00339,2026-02-19,Cikarang,CKR-L2,morning,Bracket,Supplier B,1.3,1293,19.5,,74.9,65.2,0
+B01109,2026-06-17,Cikarang,CKR-L4,Morning,Bracket,Supplier D,6.2,1234,,208.6,86.2,72.6,0
+B00225,2026-02-03,KARAWANG,KRW-L3,Morning,Shaft,Supplier A,5.2,690,36.6,232.9,80.4,88.5,0
+B00020,2026-01-03,Surabaya,SBY-L2,night,Shaft,Supplier A,7.5,697,34.2,9999.0,95.9,87.6,0
+B01097,16/06/2026,Cikarang,CKR-L2,Afternoon,Housing,Supplier D,3.6,473,50.7,201.6,74.2,71.0,0
+B00419,2026-03-04,karawang,KRW-L3,Afternoon,Bracket,Supplier A,3.3,1177,,217.8,64.6,71.6,0
+B01100,2026-06-17,Cikarang ,CKR-L4,afternoon,Bracket,Supplier B,2.3,1091,16.8,224.4,87.6,61.9,0
+B00992,30/05/2026,KARAWANG,KRW-L1,Morning,Shaft,Supplier A,4.6,683,36.7,238.7,77.6,68.6,0
+B00386,2026-02-26,surabaya,SBY-L2,Afternoon,Shaft,Supplier A,7.5,618,38.4,245.0,85.4,63.5,0
+B00930,2026-05-21,Surabaya,SBY-L3,Night,Shaft,Supplier B,1.9,586,39.6,245.7,91.6,82.5,0
+B00453,2026-03-09,KRW,KRW-L1,Morning,Shaft,Supplier C,7.1,681,41.4,242.2,86.3,82.8,0
+B00265,2026-02-09,Karawang,KRW-L4,Afternoon,Shaft,Supplier A,1.9,652,35.2,250.4,86.6,66.3,0
+B01065,2026-06-11,Cikarang,CKR-L3,Night,Shaft,Supplier A,9.0,653,38.7,231.7,82.9,50.5,1
+B00161,2026-01-23,Karawang,KRW-L4,Morning,Bracket,Supplier A,5.1,1241,,210.8,86.7,56.7,0
+B00111,2026-01-14,Surabaya,SBY-L4,Night,Bracket,Supplier A,2.4,1175,16.4,214.3,77.1,70.2,1
+B00304,2026-02-14,Karawang,KRW-L4,Afternoon,Bracket,Supplier A,9.0,1130,19.2,210.7,88.5,59.1,0
+B00460,10/03/2026,SBY,SBY-L1,Morning,Housing,Supplier D,2.2,445,,201.4,74.8,82.9,1
+B00049,2026-01-07,Karawang,KRW-L4,morning,Shaft,Supplier B,6.3,738,36.0,256.7,88.3,61.8,0
+B00510,2026-03-16,surabaya,SBY-L3,Morning,Housing,Supplier A,6.3,504,49.3,200.6,79.3,71.4,0
+B00019,2026-01-03,cikarang,CKR-L1,Shift 2,Shaft,Supplier B,8.0,600,42.0,233.7,81.0,65.9,0
+B01068,2026-06-11,CKR,CKR-L3,Shift 1,Bracket,Supplier A,6.2,1295,18.3,,82.7,60.2,0
+B00935,2026-05-21,KRW,KRW-L3,Morning,Gear,Supplier A,,714,32.4,239.1,83.1,63.6,0
+B01115,2026-06-18,Cikarang,CKR-L2,Morning,Gear,Supplier D,2.8,814,33.6,224.7,103.6,59.2,0
+B00886,2026-05-14,Cikarang,CKR-L1,Morning,Shaft,Supplier B,9.3,673,41.2,221.1,78.2,61.8,1
+B00276,2026-02-11,Karawang,KRW-L2,Night,Housing,Supplier C,3.9,459,52.9,192.3,85.3,52.2,0
+B00115,2026-01-14,Surabaya,SBY-L1,Afternoon,Bracket,Supplier A,9.2,1157,18.0,198.6,86.4,55.1,0
+B00728,2026-04-18,Cikarang,CKR-L4,morning,Gear,Supplier C,,813,29.3,236.7,89.5,70.8,0
+B01156,2026-06-24,Cikarang,CKR-L4,night,Bracket,Supplier B,2.2,1148,18.6,206.7,78.1,67.4,0
+B00002,2026-01-01,Karawang ,KRW-L4,Night,Shaft,Supplier B,4.5,585,,235.0,88.5,81.9,1
+B00228,2026-02-03,Cikarang,CKR-L3,Afternoon,Gear,Supplier C,2.5,771,33.4,235.9,88.4,71.9,0
+B00134,2026-01-17,Cikarang,CKR-L4,Shift 2,Bracket,Supplier B,3.0,1317,18.4,209.7,93.8,71.2,0
+B00249,2026-02-07,Surabaya,SBY-L2,afternoon,Housing,Supplier C,4.0,455,62.7,190.9,79.2,86.4,0
+B00497,2026-03-15,Cikarang,CKR-L2,Afternoon,Shaft,Supplier C,7.5,662,43.0,240.1,91.3,60.9,0
+B00961,2026-05-25,Surabaya,SBY-L1,Night,Gear,Supplier B,0.3,834,36.3,222.6,78.8,64.0,0
+B00336,19/02/2026,KARAWANG,KRW-L1,Morning,Housing,Supplier B,6.7,518,50.7,201.8,85.8,63.8,0
+B00440,2026-03-07,Cikarang,CKR-L3,Morning,Gear,Supplier C,4.8,867,32.4,,94.6,56.3,0
+B01167,2026-06-26,Cikarang,CKR-L4,Night,Shaft,Supplier C,16.2,652,45.0,231.2,84.6,55.8,0
+B00813,02/05/2026,Karawang,KRW-L4,Morning,Shaft,Supplier E,6.4,653,43.5,244.5,98.4,67.0,0
+B01052,08/06/2026,Cikarang,CKR-L1,Morning,Housing,Supplier A,8.9,475,57.1,199.2,79.1,72.8,0
+B00442,2026-03-07,Cikarang,CKR-L1,Shift 1,Housing,Supplier A,4.2,580,52.2,193.8,81.5,69.2,0
+B01163,2026-06-25,Karawang,KRW-L1,Night,Shaft,Supplier D,1.7,574,38.4,253.9,82.4,51.7,1
+B01114,2026-06-18,Surabaya ,SBY-L2,Afternoon,Bracket,Supplier C,99.0,1282,17.6,200.7,86.7,63.3,0
+B00839,2026-05-06,Karawang,KRW-L2,morning,Gear,Supplier A,4.3,890,32.1,223.5,92.3,54.5,1
+B01048,2026-06-07,karawang,KRW-L4,Night,Shaft,Supplier D,5.5,690,47.5,237.3,79.6,70.9,1
+B01104,2026-06-17,Cikarang,CKR-L3,Afternoon,Gear,Supplier C,2.5,819,36.3,227.3,81.7,55.2,0
+B01150,2026-06-23,Karawang,KRW-L2,night,Housing,Supplier E,3.4,502,46.7,202.0,84.7,67.6,0
+B00243,06/02/2026,Surabaya,SBY-L4,Shift 2,Housing,Supplier B,5.0,515,51.1,202.1,67.2,81.7,0
+B00684,2026-04-11,cikarang,CKR-L2,Afternoon,Shaft,Supplier C,5.2,662,42.8,241.6,79.6,64.3,0
+B00658,2026-04-07,cikarang,CKR-L3,Shift 1,Bracket,Supplier A,7.4,1127,18.3,202.8,81.0,77.4,0
+B00505,16/03/2026,KARAWANG,KRW-L4,Afternoon,Gear,Supplier D,4.9,948,33.5,229.3,78.9,65.6,0
+B00409,2026-03-02,Cikarang,CKR-L4,Morning,Shaft,Supplier A,0.7,671,40.8,236.0,84.8,71.0,0
+B01164,2026-06-25,Surabaya,SBY-L2,Morning,Bracket,Supplier E,5.2,1189,18.2,200.8,82.6,72.7,0
+B01106,2026-06-17,Karawang ,KRW-L2,Night,Shaft,Supplier C,2.7,702,49.3,218.0,84.3,62.7,1
+B01062,2026-06-10,Cikarang,CKR-L1,Afternoon,Housing,Supplier D,6.0,436,55.4,9999.0,87.6,53.9,0
+B00141,2026-01-18,Karawang,KRW-L3,Morning,Shaft,Supplier C,10.9,702,48.9,240.8,94.7,59.5,0
+B00547,2026-03-21,Surabaya,SBY-L1,Morning,Housing,Supplier A,3.6,479,53.5,198.5,102.2,74.0,0
+B00901,2026-05-16,Karawang,KRW-L1,Night,Housing,Supplier C,9.8,480,61.0,207.6,84.3,56.0,0
+B00638,2026-04-05,cikarang,CKR-L2,Morning,Housing,Supplier E,9.4,508,52.9,199.4,71.7,51.8,0
+B00689,2026-04-12,Karawang,KRW-L2,afternoon,Shaft,Supplier C,13.9,623,46.7,242.6,89.2,74.8,0
+B00622,02/04/2026,SBY,SBY-L3,Shift 2,Bracket,Supplier E,2.1,1213,19.1,205.8,82.1,75.0,0
+B00851,2026-05-08,Karawang,KRW-L1,Afternoon ,Shaft,Supplier B,9.7,702,46.1,245.2,80.7,71.1,0
+B00584,2026-03-27,Karawang,KRW-L4,Night,Gear,Supplier B,2.7,868,33.2,228.7,91.2,64.7,0
+B00333,2026-02-19,Cikarang,CKR-L1,Afternoon,Bracket,Supplier A,7.5,1209,,217.8,67.6,51.1,1
+B01116,2026-06-18,CIKARANG,CKR-L1,afternoon,Housing,Supplier B,9.4,480,43.3,197.3,85.4,67.1,0
+B01105,2026-06-17,surabaya,SBY-L3,Morning,Gear,Supplier A,1.5,845,34.9,233.8,85.6,56.9,0

@@ -1,0 +1,155 @@
+[
+ {
+  "line_id": "CKR-L1",
+  "machine": {
+   "brand": "Amada",
+   "install_year": 2012,
+   "press_capacity_ton": 400
+  },
+  "maintenance": {
+   "pm_interval_days": 60,
+   "last_audit": "2026-06-30",
+   "corrective_events_6m": 5
+  }
+ },
+ {
+  "line_id": "CKR-L2",
+  "machine": {
+   "brand": "Komatsu",
+   "install_year": 2016,
+   "press_capacity_ton": 200
+  },
+  "maintenance": {
+   "pm_interval_days": 30,
+   "last_audit": "2026-06-30",
+   "corrective_events_6m": 2
+  }
+ },
+ {
+  "line_id": "CKR-L3",
+  "machine": {
+   "brand": "Amada",
+   "install_year": 2019,
+   "press_capacity_ton": 200
+  },
+  "maintenance": {
+   "pm_interval_days": 30,
+   "last_audit": "2026-06-30"
+  }
+ },
+ {
+  "line_id": "CKR-L4",
+  "machine": {
+   "brand": "Aida",
+   "install_year": 2022,
+   "press_capacity_ton": 300
+  },
+  "maintenance": {
+   "pm_interval_days": 45,
+   "last_audit": "2026-06-30",
+   "corrective_events_6m": 1
+  }
+ },
+ {
+  "line_id": "KRW-L1",
+  "machine": {
+   "brand": "Komatsu",
+   "install_year": 2010,
+   "press_capacity_ton": 300
+  },
+  "maintenance": {
+   "pm_interval_days": 90,
+   "last_audit": "2026-06-30",
+   "corrective_events_6m": 8
+  }
+ },
+ {
+  "line_id": "KRW-L2",
+  "machine": {
+   "brand": "Amada",
+   "install_year": 2014,
+   "press_capacity_ton": 300
+  },
+  "maintenance": {
+   "pm_interval_days": 60,
+   "last_audit": "2026-06-30",
+   "corrective_events_6m": 4
+  }
+ },
+ {
+  "line_id": "KRW-L3",
+  "machine": {
+   "brand": "Aida",
+   "install_year": 2018,
+   "press_capacity_ton": 200
+  },
+  "maintenance": {
+   "pm_interval_days": 30,
+   "last_audit": "2026-06-30",
+   "corrective_events_6m": 1
+  }
+ },
+ {
+  "line_id": "KRW-L4",
+  "machine": {
+   "brand": "Komatsu",
+   "install_year": 2021,
+   "press_capacity_ton": 300
+  },
+  "maintenance": {
+   "pm_interval_days": 30,
+   "last_audit": "2026-06-30"
+  }
+ },
+ {
+  "line_id": "SBY-L1",
+  "machine": {
+   "brand": "Amada",
+   "install_year": 2015,
+   "press_capacity_ton": 300
+  },
+  "maintenance": {
+   "pm_interval_days": 45,
+   "last_audit": "2026-06-30",
+   "corrective_events_6m": 3
+  }
+ },
+ {
+  "line_id": "SBY-L2",
+  "machine": {
+   "brand": "Aida",
+   "install_year": 2017,
+   "press_capacity_ton": 300
+  },
+  "maintenance": {
+   "pm_interval_days": 30,
+   "last_audit": "2026-06-30",
+   "corrective_events_6m": 2
+  }
+ },
+ {
+  "line_id": "SBY-L3",
+  "machine": {
+   "brand": "Komatsu",
+   "install_year": 2020,
+   "press_capacity_ton": 400
+  },
+  "maintenance": {
+   "pm_interval_days": 60,
+   "last_audit": "2026-06-30",
+   "corrective_events_6m": 2
+  }
+ },
+ {
+  "line_id": "SBY-L4",
+  "machine": {
+   "brand": "Aida",
+   "install_year": 2023,
+   "press_capacity_ton": 400
+  },
+  "maintenance": {
+   "pm_interval_days": 30,
+   "last_audit": "2026-06-30"
+  }
+ }
+]
